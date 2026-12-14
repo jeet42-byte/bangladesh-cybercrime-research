@@ -233,7 +233,7 @@ Every other domain is **spoofable**: no DMARC, `p=none`, `pct` below 100, or an 
 
 | Date | Change | Reason |
 |---|---|---|
-| — | — | — |
+| 2026-12-14 | Upgraded `measure/analyse.py` (added pure-Python markdown tables replacing `tabulate`, Firth penalised profile-likelihood CIs & LRT *p*-values, Generalized VIF, AUC/Brier/Hosmer–Lemeshow diagnostics, HC3 robust SEs for OLS, ordinal logistic model on `email_score`, explicit unmeasurable-denominator reporting, and sensitivity models for missing Team Cymru ASNs and separation cell). Pre-registered outcome definitions (`outcomes.py`) and primary model specifications remain unchanged. | Resolve `tabulate` runtime error and meet peer-review reporting standards (SAMPL/Heinze & Schemper 2002) without altering pre-registered outcomes or hypotheses. |
 
 ## 12. Timeline (indicative)
 

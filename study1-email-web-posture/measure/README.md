@@ -38,5 +38,10 @@ cd "E:\crime auto\bangladesh-crime-monitor\research\study1-email-web-posture\mea
 ..\..\..\backend\.venv\Scripts\python.exe measure.py ..\frame\frame_BENCH_v2.csv --round benchmark
 ..\..\..\backend\.venv\Scripts\python.exe outcomes.py raw\1
 ..\..\..\backend\.venv\Scripts\python.exe outcomes.py raw\benchmark
+..\..\..\backend\.venv\Scripts\python.exe analyse.py results_1.csv results_benchmark.csv
 ```
-**Round 2** runs 14–28 days later with `--round 2`, and the same frames.
+**Round 2** runs 14–28 days later with `--round 2`, and the same frames, then pass `--round2 results_2.csv` to `analyse.py`:
+```
+..\..\..\backend\.venv\Scripts\python.exe outcomes.py raw\2
+..\..\..\backend\.venv\Scripts\python.exe analyse.py results_1.csv results_benchmark.csv --round2 results_2.csv
+```
