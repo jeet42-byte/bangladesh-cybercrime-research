@@ -1,0 +1,89 @@
+﻿institution,sector,subtype,ownership,candidate_domain,notes,resolves_ip,final_url,http_status,page_title,redirects_off_domain,mail_domains_seen,check_error,cert_note
+National portal (bangladesh.gov.bd),GOV-MIN,portal,public,bangladesh.gov.bd,,"104.21.32.253,172.67.157.39",https://bangladesh.gov.bd/,200,হোম | বাংলাদেশ জাতীয় তথ্য বাতায়ন,,,,
+President's Office (Bangabhaban),GOV-MIN,office,public,bangabhaban.gov.bd,,159.13.20.243,https://bangabhaban.gov.bd/,200,হোম | রাষ্ট্রপতির কার্যালয়,,,,
+Prime Minister's / Chief Adviser's Office,GOV-MIN,office,public,pmo.gov.bd,CHECK current name/domain under interim government,159.13.20.243,https://pmo.gov.bd/,200,হোম | প্রধানমন্ত্রীর কার্যালয়,,,,
+Cabinet Division,GOV-MIN,division,public,cabinet.gov.bd,,159.13.20.243,https://cabinet.gov.bd/,200,হোম | মন্ত্রিপরিষদ বিভাগ,,cabinet.gov.bd,,
+Finance Division,GOV-MIN,division,public,mof.gov.bd,,159.13.20.243,https://mof.gov.bd/,200,"হোম | অর্থ বিভাগ, অর্থ মন্ত্রণালয়",,,,
+Internal Resources Division,GOV-MIN,division,public,ird.gov.bd,,159.13.20.243,https://ird.gov.bd/,200,হোম | অভ্যন্তরীণ সম্পদ বিভাগ,,,,
+Economic Relations Division,GOV-MIN,division,public,erd.gov.bd,,159.13.20.243,https://erd.gov.bd/,200,হোম | অর্থনৈতিক সম্পর্ক বিভাগ,,,,
+Financial Institutions Division,GOV-MIN,division,public,fid.gov.bd,,159.13.20.243,https://fid.gov.bd/,200,হোম | আর্থিক প্রতিষ্ঠান বিভাগ,,,,
+Ministry of Foreign Affairs,GOV-MIN,ministry,public,mofa.gov.bd,,159.13.20.243,https://mofa.gov.bd/,200,হোম | পররাষ্ট্র মন্ত্রণালয়,,a2i.gov.bd;mofa.gov.bd,,
+Public Security Division (Home),GOV-MIN,division,public,mhapsd.gov.bd,,159.13.20.243,https://mhapsd.gov.bd/,200,হোম | জননিরাপত্তা বিভাগ,,,,
+Security Services Division (Home),GOV-MIN,division,public,ssd.gov.bd,,159.13.20.243,https://ssd.gov.bd/,200,হোম | সুরক্ষা সেবা বিভাগ,,,,
+Law and Justice Division,GOV-MIN,division,public,lawjusticediv.gov.bd,,159.13.20.243,https://lawjusticediv.gov.bd/,200,হোম | আইন ও বিচার বিভাগ,,,,
+Legislative and Parliamentary Affairs Division,GOV-MIN,division,public,legislativediv.gov.bd,,159.13.20.243,https://legislativediv.gov.bd/,200,হোম | লেজিসলেটিভ ও সংসদ বিষয়ক বিভাগ,,,,
+Planning Division,GOV-MIN,division,public,plandiv.gov.bd,,159.13.20.243,https://plandiv.gov.bd/,200,হোম | পরিকল্পনা বিভাগ,,,,
+Implementation Monitoring and Evaluation Division,GOV-MIN,division,public,imed.gov.bd,,159.13.20.243,https://imed.gov.bd/,200,হোম | বাস্তবায়ন পরিবীক্ষণ ও মূল্যায়ন বিভাগ,,imed.gov.bd,,
+Statistics and Informatics Division,GOV-MIN,division,public,sid.gov.bd,,159.13.20.243,https://sid.gov.bd/,200,হোম | পরিসংখ্যান ও তথ্য ব্যবস্থাপনা বিভাগ,,,,
+Posts and Telecommunications Division,GOV-MIN,division,public,ptd.gov.bd,,159.13.20.243,https://ptd.gov.bd/,200,হোম | ডাক ও টেলিযোগাযোগ বিভাগ,,,,
+ICT Division,GOV-MIN,division,public,ictd.gov.bd,,159.13.20.243,https://ictd.gov.bd/,200,হোম | তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ,,,,
+Secondary and Higher Education Division,GOV-MIN,division,public,shed.gov.bd,,159.13.20.243,https://shed.gov.bd/,200,হোম | মাধ্যমিক ও উচ্চ শিক্ষা বিভাগ,,,,
+Technical and Madrasah Education Division,GOV-MIN,division,public,tmed.gov.bd,,159.13.20.243,https://tmed.gov.bd/,200,হোম | কারিগরি ও মাদ্রাসা শিক্ষা বিভাগ,,,,
+Ministry of Primary and Mass Education,GOV-MIN,ministry,public,mopme.gov.bd,,159.13.20.243,https://mopme.gov.bd/,200,হোম | প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়,,,,
+Health Services Division,GOV-MIN,division,public,hsd.gov.bd,,159.13.20.243,https://hsd.gov.bd/,200,হোম | স্বাস্থ্য সেবা বিভাগ,,,,
+Medical Education and Family Welfare Division,GOV-MIN,division,public,mefwd.gov.bd,,159.13.20.243,https://mefwd.gov.bd/,200,হোম | স্বাস্থ্য শিক্ষা ও পরিবার কল্যাণ বিভাগ,,,,
+Ministry of Commerce,GOV-MIN,ministry,public,mincom.gov.bd,,159.13.20.243,https://mincom.gov.bd/,200,হোম | বাণিজ্য মন্ত্রণালয়,,mincom.gov.bd,,
+Ministry of Industries,GOV-MIN,ministry,public,moind.gov.bd,,159.13.20.243,https://moind.gov.bd/,200,হোম | শিল্প মন্ত্রণালয়,,,,
+Ministry of Agriculture,GOV-MIN,ministry,public,moa.gov.bd,,159.13.20.243,https://moa.gov.bd/,200,হোম | কৃষি মন্ত্রণালয়,,,,
+Ministry of Fisheries and Livestock,GOV-MIN,ministry,public,mofl.gov.bd,,159.13.20.243,https://mofl.gov.bd/,200,হোম | মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়,,,,
+Ministry of Food,GOV-MIN,ministry,public,mofood.gov.bd,,159.13.20.243,https://mofood.gov.bd/,200,হোম | খাদ্য মন্ত্রণালয়,,,,
+Ministry of Disaster Management and Relief,GOV-MIN,ministry,public,modmr.gov.bd,,159.13.20.243,https://modmr.gov.bd/,200,হোম | দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়,,,,
+"Ministry of Environment, Forest and Climate Change",GOV-MIN,ministry,public,moef.gov.bd,,159.13.20.243,https://moef.gov.bd/,200,"হোম | পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়",,,,
+Ministry of Water Resources,GOV-MIN,ministry,public,mowr.gov.bd,,159.13.20.243,https://mowr.gov.bd/,200,হোম | পানি সম্পদ মন্ত্রণালয়,,,,
+Ministry of Land,GOV-MIN,ministry,public,minland.gov.bd,,159.13.20.243,https://minland.gov.bd/,200,হোম | ভূমি মন্ত্রণালয়,,minland.gov.bd,,
+Local Government Division,GOV-MIN,division,public,lgd.gov.bd,,159.13.20.243,https://lgd.gov.bd/,200,হোম | স্থানীয় সরকার বিভাগ,,lgd.gov.bd,,
+Rural Development and Cooperatives Division,GOV-MIN,division,public,rdcd.gov.bd,,159.13.20.243,https://rdcd.gov.bd/,200,হোম | পল্লী উন্নয়ন ও সমবায় বিভাগ,,,,
+Power Division,GOV-MIN,division,public,powerdivision.gov.bd,,159.13.20.243,https://powerdivision.gov.bd/,200,হোম | বিদ্যুৎ বিভাগ,,,,
+Energy and Mineral Resources Division,GOV-MIN,division,public,emrd.gov.bd,,159.13.20.243,https://emrd.gov.bd/,200,হোম | জ্বালানি ও খনিজ সম্পদ বিভাগ,,,,
+Road Transport and Highways Division,GOV-MIN,division,public,rthd.gov.bd,,159.13.20.243,https://rthd.gov.bd/,200,হোম | সড়ক পরিবহন ও মহাসড়ক বিভাগ,,,,
+Bridges Division,GOV-MIN,division,public,bridgesdivision.gov.bd,,159.13.20.243,https://bridgesdivision.gov.bd/,200,হোম | সেতু বিভাগ,,,,
+Ministry of Railways,GOV-MIN,ministry,public,mor.gov.bd,,159.13.20.243,https://mor.gov.bd/,200,হোম | রেলপথ মন্ত্রণালয়,,mor.gov.bd,,
+Ministry of Shipping,GOV-MIN,ministry,public,mos.gov.bd,,159.13.20.243,https://mos.gov.bd/,200,হোম | নৌপরিবহন মন্ত্রণালয়,,,,
+Ministry of Civil Aviation and Tourism,GOV-MIN,ministry,public,mocat.gov.bd,,159.13.20.243,https://mocat.gov.bd/,200,হোম | বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়,,,,
+Ministry of Housing and Public Works,GOV-MIN,ministry,public,mohpw.gov.bd,,159.13.20.243,https://mohpw.gov.bd/,200,হোম | গৃহায়ন ও গণপূর্ত মন্ত্রণালয়,,,,
+Ministry of Public Administration,GOV-MIN,ministry,public,mopa.gov.bd,,159.13.20.243,https://mopa.gov.bd/,200,হোম | জনপ্রশাসন মন্ত্রণালয়,,,,
+Ministry of Labour and Employment,GOV-MIN,ministry,public,mole.gov.bd,,159.13.20.243,https://mole.gov.bd/,200,হোম | শ্রম ও কর্মসংস্থান মন্ত্রণালয়,,,,
+Ministry of Expatriates' Welfare and Overseas Employment,GOV-MIN,ministry,public,probashi.gov.bd,,159.13.20.243,https://probashi.gov.bd/,200,হোম | প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়,,,,
+Ministry of Social Welfare,GOV-MIN,ministry,public,msw.gov.bd,,159.13.20.243,https://msw.gov.bd/,200,হোম | সমাজকল্যাণ মন্ত্রণালয়,,,,
+Ministry of Women and Children Affairs,GOV-MIN,ministry,public,mowca.gov.bd,,159.13.20.243,https://mowca.gov.bd/,200,হোম | নারী ও শিশু বিষয়ক মন্ত্রণালয়,,,,
+Ministry of Youth and Sports,GOV-MIN,ministry,public,moysports.gov.bd,,159.13.20.243,https://moysports.gov.bd/,200,হোম | যুব ও ক্রীড়া মন্ত্রণালয়,,,,
+Ministry of Cultural Affairs,GOV-MIN,ministry,public,moca.gov.bd,,159.13.20.243,https://moca.gov.bd/,200,হোম | সংস্কৃতি বিষয়ক মন্ত্রণালয়,,,,
+Ministry of Information and Broadcasting,GOV-MIN,ministry,public,moi.gov.bd,,159.13.20.243,https://moi.gov.bd/,200,হোম | তথ্য ও সম্প্রচার মন্ত্রণালয়,,,,
+Ministry of Religious Affairs,GOV-MIN,ministry,public,mora.gov.bd,,159.13.20.243,https://mora.gov.bd/,200,হোম | ধর্ম বিষয়ক মন্ত্রণালয়,,,,
+Ministry of Defence,GOV-MIN,ministry,public,mod.gov.bd,,159.13.20.243,https://mod.gov.bd/,200,হোম | প্রতিরক্ষা মন্ত্রণালয়,,,,
+Ministry of Liberation War Affairs,GOV-MIN,ministry,public,molwa.gov.bd,,159.13.20.243,https://molwa.gov.bd/,200,হোম | মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়,,,,
+Ministry of Chittagong Hill Tracts Affairs,GOV-MIN,ministry,public,mochta.gov.bd,,159.13.20.243,https://mochta.gov.bd/,200,হোম | পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয়,,,,
+Ministry of Science and Technology,GOV-MIN,ministry,public,most.gov.bd,,159.13.20.243,https://most.gov.bd/,200,হোম | বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়,,,,
+Ministry of Textiles and Jute,GOV-MIN,ministry,public,motj.gov.bd,,159.13.20.243,https://motj.gov.bd/,200,হোম | বস্ত্র ও পাট মন্ত্রণালয়,,,,
+Bangladesh Police,GOV-AGY,law enforcement,public,police.gov.bd,,103.95.38.134,https://www.police.gov.bd,200,Bangladesh Police,,police.gov.bd,,
+Criminal Investigation Department (CID),GOV-AGY,law enforcement,public,cid.gov.bd,,103.95.38.186,https://www.cid.gov.bd/,200,CID | Bangladesh Police,,1.3.2;police.gov.bd,,
+National Board of Revenue,GOV-AGY,revenue,public,nbr.gov.bd,,"104.21.43.190,172.67.184.78",https://nbr.gov.bd/,200,"National Board of Revenue (NBR), Bangladesh",,,,
+Bangladesh Election Commission,GOV-AGY,election,public,ecs.gov.bd,,"104.26.8.123,104.26.9.123,172.67.75.33",https://ecs.gov.bd/,403,Just a moment...,,,,
+BGD e-GOV CIRT,GOV-AGY,ICT/CERT,public,cirt.gov.bd,,103.48.19.192,https://cirt.gov.bd/,200,BGD e-GOV CIRT | Homepage,,5.3.3;cirt.gov.bd,,
+Aspire to Innovate (a2i),GOV-AGY,ICT,public,a2i.gov.bd,,"104.21.17.167,172.67.177.179",https://a2i.gov.bd/,200,হোম | এসপায়ার টু ইনোভেট (এটুআই),,,,
+Directorate General of Health Services,GOV-AGY,health,public,dghs.gov.bd,,"104.26.0.87,104.26.1.87,172.67.74.126",https://dghs.gov.bd/,200,হোম | স্বাস্থ্য অধিদপ্তর,,director.dghs.gov.bd;gmail.com;ld.dghs.gov.bd;ld.dghs.gov.com;mis.dghs.gov.bd,,
+Directorate of Secondary and Higher Education,GOV-AGY,education,public,dshe.gov.bd,,159.13.20.227,https://dshe.gov.bd/,200,হোম | মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর,,,,
+Bangladesh Securities and Exchange Commission,GOV-AGY,regulator,public,sec.gov.bd,,114.130.241.97,https://sec.gov.bd/,200,Home | BSEC,,1.11.3;4.1.0-rc.0;sec.gov.bd,,
+Dhaka Stock Exchange,GOV-AGY,market,mixed,dsebd.org,demutualised exchange; ownership mixed,"3.164.36.127,3.164.36.68,3.164.36.78",https://www.dse.com.bd/,200,Dhaka Stock Exchange — Bangladesh's Capital Market,yes,dse.com.bd,,
+Supreme Court of Bangladesh,GOV-AGY,judiciary,public,supremecourt.gov.bd,,123.49.57.220,https://supremecourt.gov.bd/web/,200,Home : Supreme Court of Bangladesh,,supremecourt.gov.bd,,
+Bangladesh Railway,GOV-AGY,transport,public,railway.gov.bd,,159.13.20.227,https://railway.gov.bd/,200,হোম | বাংলাদেশ রেলওয়ে,,,,
+Biman Bangladesh Airlines,GOV-AGY,transport (SOE),state-owned enterprise,biman-airlines.com,,"104.26.10.241,104.26.11.241,172.67.69.97",https://biman-airlines.com/,403,Just a moment...,,,,
+Bangladesh Parliament Secretariat,GOV-MIN,office,public,parliament.gov.bd,,103.156.52.158,https://www.parliament.gov.bd/,200,Bangladesh Parliament,,gmail.com;parliament.gov.bd,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Armed Forces Division,GOV-MIN,division,public,afd.gov.bd,,"104.21.32.80,172.67.184.107",https://afd.gov.bd/,522,,,,,
+Rapid Action Battalion (RAB),GOV-AGY,law enforcement,public,rab.gov.bd,,103.22.96.21,https://rab.gov.bd/,200,Special Response Battalion,,2.11.8;5.3.3,,"certificate verify failed: Hostname mismatch, certificate is not valid for 'rab.gov.bd"
+Bangladesh Telecommunication Regulatory Commission,GOV-AGY,regulator,public,btrc.gov.bd,,131.186.50.33,https://btrc.gov.bd/,200,হোম | বাংলাদেশ টেলিযোগাযোগ রেগুলেটরি কমিশন,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Department of Immigration and Passports,GOV-AGY,identity,public,dip.gov.bd,,131.186.50.33,https://dip.gov.bd/,200,হোম | ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর,,moha.gov.bd,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+NID Registration Wing (Election Commission),GOV-AGY,identity,public,nidw.gov.bd,,103.48.16.222,,,,,,ConnectTimeout: [WinError 10060] A connection attempt failed because the connected party did not,
+Bangladesh Computer Council,GOV-AGY,ICT,public,bcc.gov.bd,,159.13.21.220,https://bcc.gov.bd/,200,হোম | বাংলাদেশ কম্পিউটার কাউন্সিল (বিসিসি),,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Directorate of Primary Education,GOV-AGY,education,public,dpe.gov.bd,,159.13.20.227,https://dpe.gov.bd/,200,হোম | প্রাথমিক শিক্ষা অধিদপ্তর,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Chittagong Stock Exchange,GOV-AGY,market,mixed,cse.com.bd,demutualised exchange; ownership mixed,66.226.75.95,https://www.cse.com.bd/,200,CSE,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Bangladesh Bureau of Statistics,GOV-AGY,statistics,public,bbs.gov.bd,,159.13.21.220,https://bbs.gov.bd/,200,হোম | বাংলাদেশ পরিসংখ্যান ব্যুরো,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Bangladesh Investment Development Authority,GOV-AGY,investment,public,bida.gov.bd,,198.202.211.1,http://bida.gov.bd/,409,DNS resolution error | bida.gov.bd | Cloudflare,,,,
+Anti-Corruption Commission,GOV-AGY,anti-corruption,public,acc.org.bd,,159.13.21.220,https://acc.org.bd/,200,হোম | দুর্নীতি দমন কমিশন,,acc.org.bd,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Bangladesh Post Office,GOV-AGY,postal,public,bdpost.gov.bd,,131.186.50.33,https://bdpost.gov.bd/,200,হোম | ডাক অধিদপ্তর,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Dhaka North City Corporation,GOV-AGY,local government,public,dncc.gov.bd,,159.13.21.220,https://dncc.gov.bd/,200,হোম | ঢাকা উত্তর সিটি কর্পোরেশন,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Dhaka South City Corporation,GOV-AGY,local government,public,dscc.gov.bd,,159.13.21.220,https://dscc.gov.bd/,200,হোম | ঢাকা দক্ষিণ সিটি কর্পোরেশন,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Titas Gas Transmission and Distribution,GOV-AGY,utility (SOE),state-owned enterprise,titasgas.org.bd,,114.130.119.207,https://titasgas.gov.bd/,200,হোম | তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি,yes,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Dhaka Electric Supply Company (DESCO),GOV-AGY,utility (SOE),state-owned enterprise,desco.gov.bd,domain uncertain,131.186.51.242,https://desco.gov.bd/,200,হোম | ঢাকা ইলেকট্রিসিটি সাপ্লাই পিএলসি (ডেসকো),,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Dhaka Power Distribution Company (DPDC),GOV-AGY,utility (SOE),state-owned enterprise,dpdc.gov.bd,domain uncertain,131.186.51.242,https://dpdc.gov.bd/,200,হোম | ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড (ডিপিডিসি),,dpdc.gov.bd,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010
+Dhaka WASA,GOV-AGY,utility,public,dwasa.org.bd,,131.186.51.242,https://dwasa.org.bd/,200,হোম | ঢাকা ওয়াসা,,,,certificate verify failed: unable to get local issuer certificate (_ssl.c:1010

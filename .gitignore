@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+~$*
+
+# Scoping review full texts (copyright)
+scoping-review/pdfs/
+scoping-review/download_log.csv
+
+# Study 1 institution-level raw/results (aggregate reporting only per protocol §9)
+study1-email-web-posture/measure/raw/
+study1-email-web-posture/measure/results_*.csv
+study1-email-web-posture/measure/analysis/
