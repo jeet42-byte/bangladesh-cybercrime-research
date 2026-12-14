@@ -1,3 +1,5 @@
 raw/
 results_*.csv
 analysis/
+disclosure/
+qc_*.csv

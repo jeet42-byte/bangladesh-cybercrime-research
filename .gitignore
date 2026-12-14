@@ -20,3 +20,5 @@ scoping-review/download_log.csv
 study1-email-web-posture/measure/raw/
 study1-email-web-posture/measure/results_*.csv
 study1-email-web-posture/measure/analysis/
+study1-email-web-posture/measure/disclosure/
+study1-email-web-posture/measure/qc_*.csv

@@ -126,3 +126,11 @@ def test_cohens_kappa_and_round2_stability(tmp_path=None):
         assert summary["round2"]["matched_n"] == 4
         assert summary["round2"]["spoofable_to_protected"] == 1
         assert "secret-alpha.com" not in md
+
+
+def test_disclosure_fix_recommendations():
+    from make_disclosure_packet import _fix_recommendation
+    r_missing = pd.Series({"domain": "x.bd", "email_domain": "x.bd", "dmarc_count": 0, "dmarc_valid": False, "p": None, "pct": None})
+    assert "Publish TXT at _dmarc.x.bd" in _fix_recommendation(r_missing)
+    r_none = pd.Series({"domain": "x.bd", "email_domain": "mail.x.bd", "dmarc_count": 1, "dmarc_valid": True, "p": "none", "pct": 100})
+    assert "Upgrade _dmarc.mail.x.bd from p=none" in _fix_recommendation(r_none)

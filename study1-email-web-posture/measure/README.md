@@ -45,3 +45,10 @@ cd "E:\crime auto\bangladesh-crime-monitor\research\study1-email-web-posture\mea
 ..\..\..\backend\.venv\Scripts\python.exe outcomes.py raw\2
 ..\..\..\backend\.venv\Scripts\python.exe analyse.py results_1.csv results_benchmark.csv --round2 results_2.csv
 ```
+
+## Responsible disclosure & 30-domain QC (protocol §9–§10)
+```
+..\..\..\backend\.venv\Scripts\python.exe make_disclosure_packet.py results_1.csv
+..\..\..\backend\.venv\Scripts\python.exe qc_30_domains.py
+```
+Outputs in `disclosure/` are git-ignored so no institution names leave the laptop.
