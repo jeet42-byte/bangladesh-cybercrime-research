@@ -360,6 +360,8 @@ Core methods references and included studies cited in the text (DOIs and reposit
 - Amin, R., & Asgar, A. R. (2026). Exploring the association between bullying and depression symptoms among adolescents in Bangladesh: Findings from nationally representative survey. *PLOS mental health.*, *3*(10), e0000722. https://doi.org/10.1371/journal.pmen.0000722
 - Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. *International Journal of Social Research Methodology*, 8(1), 19–32.
 - Arman, T. U., & Zannat, Z. (2023). Cyber-Radicalization: A New Breeding Ground for Violent Extremism in Bangladesh?. *International Journal of Research and Innovation in Social Science*, *VII*(IX), 1973–1990. https://doi.org/10.47772/ijriss.2023.71060
+- Bangladesh Bank. (2026). *Mobile Financial Services (MFS) comparative summary statement*. Dhaka: Bangladesh Bank Payment Systems Department. https://www.bb.org.bd
+- Bangladesh Telecommunication Regulatory Commission (BTRC). (2026). *Internet subscribers in Bangladesh (September 2026)*. Dhaka: BTRC. https://www.btrc.gov.bd
 - Ferdous, A. (2026). Between silence and the state: Victim-survivors’ justice journeys in cases of image-based abuse and sextortion in Bangladesh. *International Review of Victimology*. https://doi.org/10.1177/02697580261481849
 - Hasem, A. (2025). From Cyberbullying to Human Rights: A Legal and Ethical Analysis of LGBTQIA+ Online Harassment in India and Bangladesh. *INTERNATIONAL JOURNAL OF RESEARCH AND ANALYTICAL REVIEWS*, *12*(3). https://doi.org/10.56975/ijrar.v12i3.320926
 - Holt, T. J., & Bossler, A. M. (2014). An assessment of the current state of cybercrime scholarship. *Deviant Behavior*, 35(1), 20–40. https://doi.org/10.1080/01639625.2013.822209
