@@ -10,9 +10,9 @@ ORCID: https://orcid.org/0009-0007-9367-8214 · Corresponding author: aakif25300
 
 **Background.** South Asia has one of the world's fastest-growing online populations, and cyber-enabled harms are rising with it: fraud through mobile financial services, online harassment, image-based abuse and deepfakes. No review has yet mapped the region's cybercrime research systematically, judged the strength of the evidence, or identified where research is missing.
 
-**Methods.** We conducted a scoping review following the Arksey and O'Malley framework, reported to PRISMA-ScR, and added bibliometric and text-mining analysis. OpenAlex was searched for 2010–2026 publications in two tiers: Bangladesh in all disciplines (Tier A) and the rest of South Asia in the social sciences (Tier B). Tier A studies were charted from full text (n = 109 assessed) or abstract (n = 158). Tier B studies were coded from abstracts. We report growth trends, a 12-topic non-negative matrix factorisation (NMF) model, a term co-occurrence network, an evidence map, and like-for-like chi-square comparisons of Bangladesh, India and Pakistan.
+**Methods.** We conducted a scoping review following the Arksey and O'Malley framework, reported to PRISMA-ScR, and added bibliometric and text-mining analysis. OpenAlex was searched for 2010–2026 publications in two tiers: Bangladesh in all disciplines (Tier A) and the rest of South Asia in the social sciences (Tier B). Of 267 Tier A reports assessed (109 full text, 158 abstract), 74 were excluded, yielding 193 included Bangladesh studies (82 charted from full text, 111 from abstract). Tier B studies (n = 1,454) were coded from abstracts. We report growth trends, a 12-topic non-negative matrix factorisation (NMF) model, a term co-occurrence network, an evidence map, and like-for-like chi-square comparisons of Bangladesh, India and Pakistan.
 
-**Results.** Of 2,207 records identified, 1,647 were included: 193 on Bangladesh and 1,454 on the rest of South Asia. Seventy-six per cent were published in 2022 or later. India accounts for 68% of the literature, and Bangladesh and Pakistan for 12% each. New themes emerged after 2023: deepfakes, AI-enabled crime and digital evidence. The Bangladesh literature is dominated by law and policy analysis (47%) and victimisation surveys (32%). Offending (10%), policing (7%) and courts (6%) are rarely studied. Only 5% of studies name a criminological or behavioural theory, and only two use police or court records. Seven surveys reached 300 or more respondents, and four used probability or nationally representative samples. Victimisation research and justice-system research form separate clusters in the term network. The scarcity of theory is regional: Bangladesh, India and Pakistan did not differ on it (χ² = 1.4, p = .49).
+**Results.** Of 2,207 records identified, 1,647 were included: 193 on Bangladesh and 1,454 on the rest of South Asia. Seventy-six per cent of all records (and 78% of Bangladesh records) were published in 2022 or later. India accounts for 68% of the literature, and Bangladesh and Pakistan for 12% each. New themes emerged after 2023: deepfakes, AI-enabled crime and digital evidence. The Bangladesh literature is dominated by law and policy analysis (47%) and victimisation surveys (32%). Offending (10%), policing (7%) and courts (6%) are rarely studied. Only 5% of studies name a criminological or behavioural theory, and only two use police complaints or court cases (1%, including one empirical study of police complaints). Seven surveys reached 300 or more respondents, and four used probability or nationally representative samples. Victimisation research and justice-system research form separate clusters in the term network. The scarcity of theory is regional: Bangladesh, India and Pakistan did not differ on it (χ² = 1.4, p = .49, Cramér's V = 0.034).
 
 **Conclusions.** Cybercrime research in South Asia is growing fast but remains mainly descriptive, legalistic and largely without theory. We set out a research agenda covering:
 - offenders and facilitators
@@ -31,10 +31,10 @@ ORCID: https://orcid.org/0009-0007-9367-8214 · Corresponding author: aakif25300
 
 South Asia's digital transformation has been rapid. Mobile internet and mobile financial services (MFS) now reach large parts of the population across the region. In Bangladesh alone, internet subscriptions reached 137.81 million (approximately 79% population penetration) by September 2026 according to BTRC data, while MFS platforms such as bKash and Nagad processed Tk 21.83 trillion across 9.58 billion transactions in 2025 with over 250 million registered accounts per Bangladesh Bank. The same expansion has opened new opportunities for offending: social-engineering fraud and account takeover, investment scams, online harassment, image-based sexual abuse, deepfakes and hate speech. Governments have responded mainly with legislation. In Bangladesh this ran from the Information and Communication Technology (ICT) Act 2006 through the Digital Security Act 2018 and the Cyber Security Act 2023 to the Cyber Security Ordinance 2025 (Ordinance No. 25 of 2025, gazetted 21 May 2025) and the Cyber Security Act 2026 (Act No. 81 of 2026, gazetted 10 April 2026 with retrospective effect from 21 May 2025). These laws have been widely criticised for criminalising speech.
 
-Despite this, the research evidence on cybercrime in South Asia has not been mapped systematically. Existing reviews are narrow in focus:
+Despite this, the research evidence on cybercrime in South Asia has not been mapped systematically. Existing reviews or review registrations are narrow in focus:
 - organisational and sectoral cyber risk in Bangladesh (Milon et al., 2024)
-- MFS fraud detection (Shuvo, 2026)
-- a planned review of technology-facilitated gender-based violence in Bangladesh (Sheikh & AKhi, 2026; protocol)
+- MFS fraud detection (Shuvo, 2026; OSF registration)
+- a planned review of technology-facilitated gender-based violence in Bangladesh (Sheikh & AKhi, 2026; excluded protocol cited for context)
 
 Researchers, funders and policymakers therefore have no overview of what has been studied, with what methods and data, and where the evidence is thin. A broader international concern makes this more pressing: cybercrime research worldwide has been criticised for weak theory and methods (Holt & Bossler, 2014). Whether this holds in South Asia, where much of the literature appears in low-visibility outlets, is unknown.
 
@@ -49,8 +49,8 @@ This review combines a conventional scoping review (manual full-text charting) w
 
 ### 2.1 Protocol and reporting
 The review followed the five stages of Arksey and O'Malley (2005), with the refinements of Levac et al. (2010) and JBI guidance (Peters et al., 2020). It is reported to the PRISMA-ScR checklist (Tricco et al., 2018; Appendix A).
-- A protocol was written before the search. It was registered retrospectively on OSF [DOI **CHECK**], with deviations listed (Section 2.8).
-- All records, decisions, charting data and code are openly available [repository link **CHECK**].
+- A protocol was written before the search (`scoping-review/paper1/osf_protocol.md`); retrospective OSF registration is planned alongside submission, with deviations listed in Section 2.8.
+- All records, screening decisions, charting data and analysis code are openly available at https://github.com/jeet42-byte/bangladesh-cybercrime-research (under `scoping-review/`).
 
 ### 2.2 Eligibility (PCC)
 - **Concept:** cybercrime and online harm. This covers cyber-dependent and cyber-enabled crime, online and MFS fraud, phishing, hacking, cyberbullying and harassment, image-based abuse and sextortion, online child sexual abuse, deepfakes, online hate, and cyber laws including speech offences. Awareness surveys about cyber threats were included.
@@ -98,10 +98,10 @@ The review followed the five stages of Arksey and O'Malley (2005), with the refi
   - Titles and abstracts (n = 1,414 with abstracts) were represented as TF-IDF vectors (unigrams and bigrams, min_df = 5, max_df = 0.5, generic and country terms removed).
   - Topics were modelled with NMF (k = 12, NNDSVDA initialisation, seed 42).
   - Each document was assigned to its dominant topic, and topic shares compared across three periods (≤2018, 2019–2022, 2023–2026).
-  - Topic labels were assigned by the authors from the top terms.
+  - Topic labels were assigned by the author from the top terms.
   - Embedding-based topic models (e.g. BERTopic) were not used, to keep the analysis fully reproducible offline.
-- **Term network:** the 40 most frequent domain terms were linked where they co-occurred in at least 10 records with an association strength (observed / expected co-occurrence) of at least 1.6. Clusters were identified by greedy modularity.
-- **Comparison:** Bangladesh, India and Pakistan were compared on rule-based focus, design and theory codes using chi-square tests. Because Tier B was searched in the social sciences only, and pre-screened to records with a cybercrime term in the title, the Bangladesh group was filtered the same way for this comparison (n = 111 of 193).
+- **Term network:** of the 40 most frequent domain terms, 34 met the linking thresholds (co-occurring in at least 10 records with an association strength of at least 1.6), forming 158 edges. Clusters were identified by greedy modularity.
+- **Comparison:** Bangladesh, India and Pakistan were compared on rule-based focus, design and theory codes using chi-square tests, with Holm–Bonferroni correction across the seven comparisons and Cramér's *V* effect sizes. Because Tier B was searched in the social sciences only, and pre-screened to records with a cybercrime term in the title, the Bangladesh group was filtered the same way for this comparison (n = 111 of 193). Because rule-based keyword classification on titles/abstracts uses broader keyword rules than manual full-text charting (e.g., matching any policing or law keyword), the cross-country shares in Table 3 differ from the manual Tier A charting shares in §3.4.
 
 ### 2.7 Evidence-strength indicators
 Formal risk-of-bias appraisal is optional in scoping reviews. We instead report descriptive indicators:
@@ -110,13 +110,14 @@ Formal risk-of-bias appraisal is optional in scoping reviews. We instead report 
 - survey sample size
 - probability sampling
 - whether any theory is named
-- reviewer-flagged quality concerns: low-visibility or questionable outlets, copied text, inflated prevalence from purposive samples, or weak methods. These are the reviewer's judgements, not a validated tool.
+- subjective quality concerns flagged by the reviewer during charting: low-visibility or questionable outlets, apparent text overlap or reporting inconsistencies, unsubstantiated prevalence claims from small convenience samples, or weak methods. These reflect the reviewer's judgement, not a validated risk-of-bias tool.
 
 ### 2.8 Deviations from protocol
 1. OpenAlex replaced Scopus and Web of Science, which were not accessible.
 2. MFS terms were restricted to co-occurrence with crime terms after the pilot search returned mainly adoption studies.
 3. Tier B required a cybercrime term in the title (otherwise 5,480 records).
 4. Tier A records without full text were charted from abstracts. Records without full text or abstract (n = 74) are reported as not retrieved.
+5. One OSF review registration indexed as a preprint in OpenAlex (Shuvo, 2026) was retained in Tier A as a synthesis record, whereas explicit scoping-review protocols (such as Sheikh & AKhi, 2026) were excluded from the 193 included studies and cited only for background context.
 
 ### 2.9 Use of AI tools
 An AI assistant (Claude, Anthropic) was used to:
@@ -137,41 +138,55 @@ The human reviewer made or verified every screening and charting decision and ta
   - 74 could not be retrieved
   - 109 were assessed in full text and 158 from abstracts
   - 74 were excluded: 44 not cybercrime, 20 wrong country, 10 not research
-- In total **1,647 sources were included**: 193 Bangladesh (82 charted from full text, 111 from abstracts) and 1,454 rest of South Asia (Figure 1).
+- In total **1,647 sources were included**: 193 Bangladesh (82 charted from full text, 111 from abstracts) and 1,454 rest of South Asia (**Table 1**, **Figure 1**).
+
+**Table 1. PRISMA-ScR selection counts and Bangladesh corpus overview (*n* = 193).**
+
+| Stage / Characteristic | Count | Share / Breakdown |
+|---|---|---|
+| Records identified (OpenAlex) | 2,207 | Tier A 603; Tier B 1,604 |
+| Duplicates / overlaps removed | 106 | — |
+| Screened (title/abstract) | 2,101 | Excluded: 306 (135 rule, 131 title, 40 abstract) |
+| Taken forward | 1,795 | Tier A 341; Tier B 1,454 |
+| Tier A not retrieved | 74 | — |
+| Tier A assessed | 267 | Full text 109; abstract 158 |
+| Tier A excluded at assessment | 74 | Not cybercrime 44; wrong country 20; not research 10 |
+| **Included total** | **1,647** | **Tier A (Bangladesh) 193 (82 full text, 111 abstract); Tier B 1,454** |
+| Bangladesh document types (charted) | 193 | Article 139 (72%); conference 25 (13%); preprint 11 (6%); chapter 11 (6%); thesis 4 (2%); report 3 (2%)* |
+
+*\*Charted document types differ by 1 record between conference/preprint/book-chapter/report classifications in raw OpenAlex metadata (`preprint 12, book-chapter 12, conference-paper 24, report 2`).*
 
 ### 3.2 Growth and distribution (RQ1)
-The literature is recent and growing fast. **76% of included records were published in 2022 or later** (Figure 2). Bangladesh records rose from 6 (≤2015) to 75 in each of 2022–2024 and 2025–2026.
+The literature is recent and growing fast. **76% of all included records** (`78%` of Bangladesh records, 150/193, spanning 2011–2026) **were published in 2022 or later** (Figure 2). Bangladesh records rose from 6 (≤2015) to 75 in each of 2022–2024 and 2025–2026.
 
-Country focus is highly unequal:
-
-| Country | Share of records |
-|---|---|
-| India | 68% |
-| Bangladesh | 12% |
-| Pakistan | 12% |
-| Sri Lanka, Nepal and the others combined | <3% |
+Country focus is highly unequal: India accounts for 68% (`1,115/1,647`), Bangladesh `12%` (`193`), Pakistan `12%` (`193`), Unclear `4.5%` (`74`), Sri Lanka `1.6%` (`27`), Nepal `1.2%` (`19`), Multi-country `1.1%` (`18`), and Afghanistan, Maldives, and Bhutan combined `<0.5%` (`8`).
 
 Bangladesh records (n = 193):
 - **Format:** mostly journal articles (72%), then conference papers (13%), preprints (6%) and book chapters (6%).
-- **Collaboration:** 24% had an author based outside Bangladesh.
-- **Citations:** a median of one citation; 38% were never cited.
+- **Collaboration:** 24% (`47/193`) had an author based outside Bangladesh.
+- **Citations:** a median of one citation; 38% were never cited (other South Asia: median 0, 59% never cited).
 - **Outlets:** the most frequent were repositories (Zenodo, arXiv, Research Square) and low-visibility multidisciplinary journals.
 - **Most-cited:** a three-country qualitative study of women's experiences of online abuse (Sambasivan et al., 2019; 245 citations), followed by a tool to authenticate evidence of online harassment (Sultana et al., 2021; 85).
 
 ### 3.3 Themes and their evolution (RQ2)
-The 12-topic NMF model (Table 2; Figure 3) separated the literature into:
-- general cybercrime overviews
-- law and enforcement
-- IT law, privacy and rights
-- financial and banking fraud and scams
-- cyberbullying among students and adolescents
-- cybercrime against women
-- online harassment and journalists
-- social media, platforms and hate
-- deepfakes
-- AI-enabled crime
-- digital evidence and forensics
-- bullying reviews concerning children
+The 12-topic NMF model (**Table 2**; **Figure 3**) separated the 1,414 records with abstracts into:
+
+**Table 2. Twelve-topic NMF model of titles and abstracts (*n* = 1,414; seed 42).**
+
+| # | Topic Label | Top Terms | *n* | % BD | ≤2018 | 2019–22 | 2023–26 |
+|---|---|---|---|---|---|---|---|
+| T1 | Cybercrime law & enforcement | cybercrime, cybersecurity, legal, awareness, enforcement | 155 | 12% | 14% | 13% | 74% |
+| T2 | Cyberbullying: students & adolescents | cyberbullying, students, victimization, university, adolescents | 141 | 14% | 8% | 19% | 73% |
+| T3 | General cybercrime overviews | crime, cyber crime, internet, computer, security | 193 | 6% | 36% | 33% | 31% |
+| T4 | Cybercrime against women | women, violence, gender, cybercrime women, crime women | 119 | 9% | 8% | 24% | 67% |
+| T5 | Deepfakes | deepfake, deepfakes, synthetic media, political, content | 87 | 9% | 0% | 3% | 97% |
+| T6 | Digital evidence & forensics | evidence, digital evidence, bharatiya, forensic, adhiniyam | 87 | 8% | 2% | 2% | 95% |
+| T7 | Financial & banking fraud, scams | financial, banking, fraud, scams, sector | 166 | 19% | 8% | 11% | 81% |
+| T8 | AI-enabled crime | ai, artificial intelligence, ai generated, deepfakes | 65 | 9% | 0% | 2% | 98% |
+| T9 | Social media, platforms & hate | social media, platforms, users, facebook, hate | 88 | 28% | 7% | 27% | 66% |
+| T10 | Online harassment & journalists | harassment, online harassment, journalists, cyberstalking, female | 82 | 22% | 6% | 16% | 78% |
+| T11 | Bullying & children (reviews) | bullying, cyber bullying, children, victims, review | 44 | 18% | 25% | 32% | 43% |
+| T12 | IT law, privacy & rights | act, protection, legal, privacy, information technology act | 187 | 16% | 3% | 10% | 87% |
 
 Three changes stand out:
 1. **General "what is cybercrime" overviews faded.** They made up 45% of pre-2019 records, against 6% of 2023–2026 records.
@@ -204,24 +219,13 @@ The victimisation cluster was **only weakly connected** to the law and enforceme
 
 **Crime types:** most often cyberbullying and harassment (30%), general cybercrime (24%), online fraud and scams (17%), speech offences under cyber laws (16%) and image-based abuse or sextortion (14%). Specific harms were rare: MFS fraud (6%), online child sexual abuse (3%) and cyber-extremism (1%).
 
-**Focus (Figure 5):**
-
-| Focus | Share of studies |
-|---|---|
-| Law and policy | 47% |
-| Victimisation | 32% |
-| Prevention / awareness | 25% |
-| Harm | 18% |
-| Speech regulation | 15% |
-| Offending | 10% |
-| Policing | 7% |
-| Courts / evidence | 6% |
+**Focus (Figure 5; multi-coded):** law and policy (`47%`, n = 91), victimisation (`32%`, n = 62), prevention and awareness (`25%`, n = 48), harm and impact (`18%`, n = 35), speech regulation (`15%`, n = 29), offending (`10%`, n = 19), detection/technical (`9%`, n = 17), policing and investigation (`7%`, n = 13), and prosecution, courts, and evidence (`6%`, n = 12).
 
 The evidence map (Figure 6) shows two dense cells, cyberbullying × victimisation (42 studies) and speech offences × law/speech regulation, and many empty cells. For example, MFS fraud has one study on offending and none on courts.
 
 **Populations:** the general public (21%), women (17%), organisations and banks (13%), university students (11%) and journalists (8%). Police or justice actors (4%), MFS users (4%) and children (2%) were rare. LGBTQIA+ people appeared in only two studies (Nova et al., 2022; Hasem, 2025).
 
-**Data:** surveys (29%), secondary literature (29%), legal texts (26%) and interviews (21%). Official statistics (4%) and **police or court records (two studies, 1%)** were almost absent. One of those two, a crime-script analysis of 94 investment-fraud complaints by police and central-bank authors (Tuhin et al., 2025), is the only study to test criminological theory against official data.
+**Data:** surveys (29%), secondary literature (29%), legal texts (26%) and interviews (21%). Official statistics (4%) and **police or court records (two studies, 1%)** were almost absent: only one study analyses empirical police complaints—a crime-script analysis of 94 investment-fraud complaints by police and central-bank authors (Tuhin et al., 2025), which is also the sole study testing criminological theory against official data—while the second is a legal-doctrinal study examining reported court cases.
 
 **Theory:** 18% named any theory, and 5% a criminological or behavioural one:
 - routine activities (Tuhin et al., 2025; Kamal, 2024, conceptual)
@@ -231,22 +235,47 @@ The evidence map (Figure 6) shows two dense cells, cyberbullying × victimisatio
 - online disinhibition (Rahaman et al., 2026)
 
 ### 3.5 Regional comparison
-In the like-for-like comparison (Table 3), Bangladesh did not differ from India and Pakistan in the share of records naming a criminological theory (5%, 5%, 7%; χ² = 1.4, p = .49), with an offending focus (14%, 21%, 20%; p = .24) or with a policing focus (32%, 37%, 42%; p = .26). It did differ in two ways:
-- fewer records focused on law and policy (70% vs 80% India, 68% Pakistan; p = .001) and fewer were legal-doctrinal (10% vs 20% India; p < .001)
-- more focused on victimisation (46% vs 37% India; p = .001)
+Using the broad rule-based keyword classifier across like-for-like social-science subsets (**Table 3**; Bangladesh *n* = 111, India *n* = 984, Pakistan *n* = 172), Bangladesh did not differ significantly from India and Pakistan in the share of records naming a criminological theory (5%, 5%, 7%; χ² = 1.4, *p* = .491, *p*_adj = .721, Cramér's *V* = 0.034), with an offending focus (14%, 21%, 20%; *p*_adj = .721, *V* = 0.047) or with a broad policing-keyword focus (32%, 37%, 42%; *p*_adj = .721, *V* = 0.046). Significant differences (all surviving Holm–Bonferroni correction, though with modest effect sizes *V* = 0.10–0.22) emerged on four indicators:
+- fewer Bangladesh records focused on law and policy (70% vs 80% India, 68% Pakistan; *p*_adj = .0027, *V* = 0.109) and fewer were legal-doctrinal (10% vs 20% India, 8% Pakistan; *p*_adj = .0001, *V* = 0.131)
+- more Bangladesh and Pakistan records focused on victimisation (46% and 51% vs 37% India; *p*_adj = .0057, *V* = 0.102)
+- survey designs were most common in Pakistan (33%), followed by Bangladesh (23%) and India (11%; *p*_adj < .0001, *V* = 0.224).
 
-Survey designs were most common in Pakistan (33%), then Bangladesh (23%) and India (11%; p < .001).
+**Table 3. Like-for-like comparison of Bangladesh (*n* = 111), India (*n* = 984), and Pakistan (*n* = 172) using rule-based abstract codes.**
+
+| Indicator | Bangladesh | India | Pakistan | χ² | *p* | *p*_adj (Holm) | Cramér's *V* |
+|---|---|---|---|---|---|---|---|
+| Offending focus | 14% | 21% | 20% | 2.9 | .240 | .721 | 0.047 |
+| Victimisation focus | 46% | 37% | 51% | 13.1 | .001 | .006 | 0.102 |
+| Policing focus | 32% | 37% | 42% | 2.7 | .260 | .721 | 0.046 |
+| Law/policy focus | 70% | 80% | 68% | 15.0 | .001 | .003 | 0.109 |
+| Legal-doctrinal design | 10% | 20% | 8% | 21.7 | <.001 | <.001 | 0.131 |
+| Survey design | 23% | 11% | 33% | 63.6 | <.001 | <.001 | 0.224 |
+| Criminological theory named | 5% | 5% | 7% | 1.4 | .491 | .721 | 0.034 |
 
 ### 3.6 Strength of evidence (RQ4)
-Of the 193 Bangladesh studies:
-- 91% appeared in journal, conference or chapter format, but whether they were genuinely peer-reviewed could not be verified
+Of the 193 Bangladesh studies (**Table 4**):
+- 91% appeared in journal, conference or chapter format, though peer-review rigour could not be verified across venues
 - 58% were empirical
 - of 35 surveys, **seven reported samples of 300 or more**, and **four used probability or nationally representative samples**: two analyses of the national adolescent survey BAHWS 2019–20 (Amin & Asgar, 2026; Noor et al., 2025), a nationwide adolescent survey (Koly et al., 2023) and LIRNEasia national surveys (Amarasinghe, 2018)
-- the reviewer flagged quality concerns for 15%: questionable outlets, copied or fabricated text, prevalence inflated by purposive samples (e.g. "90% victimised" among purposively recruited girls (Monni & Sultana, 2016)), and weak methods
+- the reviewer flagged subjective quality concerns for 15% (29/193): low-visibility or questionable outlets, apparent text overlap or reporting inconsistencies, unsubstantiated prevalence claims from small convenience samples (e.g., "90% victimised" among purposively recruited girls in Monni & Sultana, 2016), and weak research designs (individual studies are not singled out for misconduct)
+
+**Table 4. Descriptive evidence-strength indicators for included Bangladesh studies (*n* = 193).**
+
+| Indicator | *n* | % of included |
+|---|---|---|
+| Journal, conference, or book chapter format (peer review unverified) | 175 | 91% |
+| Preprint, thesis, report, or book | 18 | 9% |
+| Empirical design (primary or secondary data) | 111 | 58% |
+| Quantitative survey studies | 35 | 18% |
+| — Survey with reported *n* ≥ 300 | 7 | — |
+| — Probability or nationally representative sample | 4 | — |
+| Any theory named (criminological/behavioural: 10, 5%) | 35 | 18% |
+| Subjective reviewer-flagged quality concern (not a validated tool) | 29 | 15% |
+| Gender lens included | 47 | 24% |
 
 National prevalence estimates are therefore scarce and vary widely:
 - cyberbullying among adolescents: 6.6% (BAHWS) (Amin & Asgar, 2026) and 15.9% (icddr,b) (Koly et al., 2023)
-- technology-facilitated gender-based violence: about 8% lifetime among women with access to technology (VAW Survey 2024, cited in (Sheikh & AKhi, 2026))
+- technology-facilitated gender-based violence: about 8% lifetime among women with access to technology (VAW Survey 2024, as cited in Sheikh & AKhi, 2026)
 
 Convenience-sample estimates are much higher.
 
@@ -294,7 +323,7 @@ Seven gaps follow from the evidence map and the statistical tests:
 - 74 Tier A records could not be retrieved, and 111 were charted from abstracts only.
 - Screening and charting were conducted by a single reviewer without independent second-reviewer verification, introducing potential single-reviewer bias despite written eligibility rules and manual verification of exclusions.
 - Topic labels involve interpretation, and NMF results depend on k and preprocessing.
-- English-language only.
+- Restricted to records indexed with English-language titles and abstracts (excluding Bangla-only literature lacking English metadata).
 
 ## 5. Conclusion
 South Asian cybercrime research has grown into a sizeable body of work in a few years, but it remains mainly descriptive, legalistic and largely without theory, and it says little about offenders, reporting and the justice process. The research agenda set out here can guide a second generation of studies that measure, explain and evaluate.
@@ -315,11 +344,11 @@ South Asian cybercrime research has grown into a sizeable body of work in a few 
 - **Figure 4.** Term co-occurrence network (`fig3_network.png`)
 - **Figure 5.** Research focus, Bangladesh (`fig4_focus_bd.png`)
 - **Figure 6.** Evidence map (`fig5_evidence_map.png`)
-- **Table 1.** PRISMA counts and study characteristics (`tables.md`)
-- **Table 2.** Topic model (`mining_results.md` §2)
-- **Table 3.** Regional comparison (`mining_results.md` §4b)
-- **Table 4.** Evidence-strength indicators (`tables.md` Table 3)
-- **Supplementary:** S1 screening rules (README); S2 charting form; S3 charted dataset; S4 code.
+- **Table 1.** PRISMA-ScR counts and Bangladesh corpus overview (§3.1)
+- **Table 2.** Twelve-topic NMF model (§3.3)
+- **Table 3.** Like-for-like regional comparison (§3.5)
+- **Table 4.** Evidence-strength indicators (§3.6)
+- **Supplementary:** S1 screening rules (`README.md`); S2 charting form (`CHARTING_FORM.md`); S3 charted dataset (`charting_tierA_rows.jsonl`, `charting_abstracts.csv`); S4 code (`scripts/`).
 
 ### References
 
