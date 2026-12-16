@@ -4,7 +4,7 @@
 
 **Ahnaf Akif**¹,², **[Second coder]** **[CHECK]**  
 ¹ University of Dhaka, Dhaka, Bangladesh · ² United International University (UIU), Dhaka, Bangladesh  
-ORCID: **[add ORCID]** · Corresponding author: **[add email]**
+ORCID: https://orcid.org/0009-0007-9367-8214 · Corresponding author: aakif2530023@mscse.uiu.ac.bd
 
 ---
 
