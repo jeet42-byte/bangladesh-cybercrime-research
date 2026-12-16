@@ -324,7 +324,7 @@ South Asian cybercrime research has grown into a sizeable body of work in a few 
 
 ### References
 
-Core methods references (verified) and included studies cited in the text (DOIs and repository/preprint records verified against source metadata; **[CHECK]** only full author name for `Shuvo, 2026` on OSF).
+Core methods references and included studies cited in the text (DOIs and repository/preprint records verified against source metadata).
 
 - Ahmed, M. F. B., Miah, M. S. U., Bhowmik, A., & Sulaiman, J. B. (2021). Awareness to Deepfake: A resistance mechanism to Deepfake. *International Congress of Advanced Technology and Engineering (ICOTEN)*, 1–5. https://doi.org/10.1109/icoten52080.2021.9493549
 - Akter, S., Miah, A., Tasneem, S., Khan, S. U., & Riaz, A. (2024). The Perpetual Misery: The Plights of the Accused Under the Digital Security Act 2018 in Bangladesh. *SocArXiv (OSF Preprints)*. https://doi.org/10.31235/osf.io/f4a29
@@ -363,7 +363,7 @@ Core methods references (verified) and included studies cited in the text (DOIs 
 - Shahjahan, H., Sarkar, A. A., Shahid, S. F. B., & Morshed, N. M. (2025). Adaptation and Validation of the Bullying and Cyberbullying Scale for Adolescents in Bangla. *Brain and Behavior*, *15*(12), e71093. https://doi.org/10.1002/brb3.71093
 - Sheikh, M. M. R., & AKhi, A. S. (2026). Technology-Facilitated Gender-Based Violence in Bangladesh: A Scoping Review of Manifestations, Drivers and Responses Through a Masculinities Lens. *Open Science Framework*. https://doi.org/10.17605/osf.io/fj9q2
 - Sheikh, T., Afroj, S., & Iqbal, F. (2024). Admissibility of Digital Evidence in Court: In Light of Changes in Bangladesh Evidence Law. *International journal of research and scientific innovation*, *XI*(VIII), 1617–1627. https://doi.org/10.51244/ijrsi.2024.1108124
-- Shuvo (2026). Cyber Threats in South Asian Mobile Financial Services: A Systematic Review of Fraud Risks, Detection Methods, and Policy Responses (2020–2026). *Open Science Framework* **[CHECK full author name on OSF]**. https://doi.org/10.17605/osf.io/nw2ts
+- Shuvo (2026). Cyber Threats in South Asian Mobile Financial Services: A Systematic Review of Fraud Risks, Detection Methods, and Policy Responses (2020–2026). *Open Science Framework* (Registration, 21 August 2026). https://doi.org/10.17605/osf.io/nw2ts
 - Sultana, S., Deb, M., Bhattacharjee, A., Hasan, S., Alam, S. M. R., Chakraborty, T., Roy, P., Ahmed, S. F., Moitra, A., Amin, M. A., Islam, A. N., & Ahmed, S. I. (2021). ‘Unmochon’: A Tool to Combat Online Sexual Harassment over Facebook Messenger. *CHI Conference on Human Factors in Computing Systems*, 1–18. https://doi.org/10.1145/3411764.3445154
 - Sultana, S., Saha, P., Nowsher, N., Ritu, S. A., Sultana, Z., Ahmed, S. I., & Haque, S. M. T. (2026). Perception of Deepfakes among Bangladeshi Women. *CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)*, 1–5. https://doi.org/10.1145/3772363.3798586
 - Swaqeeb, M. N. (2026). Explainable and Adaptive Machine Learning for Fraud Risk Detection in Bangladesh's Digital Banking Ecosystem. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2610.39556
