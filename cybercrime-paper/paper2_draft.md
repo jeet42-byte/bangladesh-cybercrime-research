@@ -2,7 +2,9 @@
 
 **Draft 1 (Preliminary Results on Partial Corpus: 1,217 of 1,965 Articles Coded).** Introduction, background, methods, and preliminary descriptive results (`results.md`). Final results, RQ3 (CIRT advisories), RQ4 (two-coder human validation), and discussion will be completed once the remaining 748 gated articles, CIRT pull, and 400-article human validation (`coding_sheet.csv`) are finished. **[CHECK]** marks remaining items. Counts are as of **16 Dec 2026**.
 
-[Author name]¹, [Second coder]² · ¹ [Affiliation] · ² [Affiliation]
+**Ahnaf Akif**¹,², **[Second coder]** **[CHECK]**  
+¹ University of Dhaka, Dhaka, Bangladesh · ² United International University (UIU), Dhaka, Bangladesh  
+ORCID: **[add ORCID]** · Corresponding author: **[add email]**
 
 ---
 

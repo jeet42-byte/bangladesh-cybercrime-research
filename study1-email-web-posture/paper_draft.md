@@ -2,9 +2,9 @@
 
 **Working Draft 1 (Round 1 + Regional Benchmark Results).** Pre-registered on OSF (`https://osf.io/ma79c`, 3 December 2026). Items marked **[ROUND 2 PENDING]** or **[CHECK]** will be completed after Round 2 (17–31 December 2026), responsible disclosure, and ethics documentation archiving. No institution is named for a weakness (Protocol §9).
 
-**[Author 1 Name]**¹, **[Co-author / Supervisor Name]**¹  
-¹ Department of Computer Science and Engineering / Cyber Security, United International University (UIU), Dhaka, Bangladesh **[CHECK affiliations & order]**  
-ORCID: **[CHECK]** · Corresponding author: **[CHECK]**
+**Ahnaf Akif**¹,², **[Co-author / Supervisor Name]**²  
+¹ University of Dhaka, Dhaka, Bangladesh · ² United International University (UIU), Dhaka, Bangladesh **[CHECK co-author & order]**  
+ORCID: **[add ORCID]** · Corresponding author: **[add email]**
 
 ---
 
