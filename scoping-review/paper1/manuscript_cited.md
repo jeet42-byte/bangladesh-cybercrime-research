@@ -30,14 +30,14 @@
 
 ## 1. Introduction
 
-South Asia's digital transformation has been rapid. Mobile internet and mobile financial services (MFS) now reach large parts of the population across the region. In Bangladesh alone, MFS platforms such as bKash and Nagad process transactions worth a substantial share of GDP **[CHECK: add Bangladesh Bank MFS statistics and citation]**. The same expansion has opened new opportunities for offending: social-engineering fraud and account takeover, investment scams, online harassment, image-based sexual abuse, deepfakes and hate speech. Governments have responded mainly with legislation. In Bangladesh this ran from the ICT Act 2006 through the Digital Security Act 2018 and the Cyber Security Act 2023 to the Cyber Security Ordinance 2025 and the Cyber Security Act 2026 **[CHECK final law names and dates]**. These laws have been widely criticised for criminalising speech.
+South Asia's digital transformation has been rapid. Mobile internet and mobile financial services (MFS) now reach large parts of the population across the region. In Bangladesh alone, internet subscriptions reached 137.81 million (approximately 79% population penetration) by September 2026 according to BTRC data, while MFS platforms such as bKash and Nagad processed Tk 21.83 trillion across 9.58 billion transactions in 2025 with over 250 million registered accounts per Bangladesh Bank. The same expansion has opened new opportunities for offending: social-engineering fraud and account takeover, investment scams, online harassment, image-based sexual abuse, deepfakes and hate speech. Governments have responded mainly with legislation. In Bangladesh this ran from the Information and Communication Technology (ICT) Act 2006 through the Digital Security Act 2018 and the Cyber Security Act 2023 to the Cyber Security Ordinance 2025 (Ordinance No. 25 of 2025, gazetted 21 May 2025) and the Cyber Security Act 2026 (Act No. 81 of 2026, gazetted 10 April 2026 with retrospective effect from 21 May 2025). These laws have been widely criticised for criminalising speech.
 
 Despite this, the research evidence on cybercrime in South Asia has not been mapped systematically. Existing reviews are narrow in focus:
 - organisational and sectoral cyber risk in Bangladesh (Milon et al., 2024)
 - MFS fraud detection (Shuvo, 2026)
 - a planned review of technology-facilitated gender-based violence in Bangladesh (Sheikh & AKhi, 2026; protocol)
 
-Researchers, funders and policymakers therefore have no overview of what has been studied, with what methods and data, and where the evidence is thin. A broader international concern makes this more pressing: cybercrime research worldwide has been criticised for weak theory and methods (Holt & Bossler, 2014 **[CHECK]**). Whether this holds in South Asia, where much of the literature appears in low-visibility outlets, is unknown.
+Researchers, funders and policymakers therefore have no overview of what has been studied, with what methods and data, and where the evidence is thin. A broader international concern makes this more pressing: cybercrime research worldwide has been criticised for weak theory and methods (Holt & Bossler, 2014). Whether this holds in South Asia, where much of the literature appears in low-visibility outlets, is unknown.
 
 This review combines a conventional scoping review (manual full-text charting) with computational mapping (bibliometrics and topic modelling) of the regional literature. Bangladesh is treated in depth as a focal case. We ask:
 - **RQ1:** How has cybercrime research in South Asia grown?
@@ -75,8 +75,7 @@ The review followed the five stages of Arksey and O'Malley (2005), with the refi
   - MFS terms, used only with fraud, scam, crime or theft terms
   - country terms
 - Tier B was limited to OpenAlex social-science fields. Full queries are in the supplementary script.
-- OpenAlex was chosen for its open, reproducible coverage, which includes regional and open-access outlets that Scopus and Web of Science index poorly.
-- **[CHECK: if supplementary Google Scholar / BanglaJOL / Scopus searches are run, report them here.]**
+- OpenAlex was chosen for its open, reproducible coverage, which includes regional and open-access outlets that Scopus and Web of Science index poorly. No supplementary Scopus, Web of Science, Google Scholar, or BanglaJOL searches were executed (noted as a limitation in §4).
 
 ### 2.4 Selection of sources
 - Records were deduplicated by DOI and title.
@@ -127,7 +126,7 @@ An AI assistant (Claude, Anthropic) was used to:
 - write the analysis code
 - prepare a first draft of this manuscript
 
-The human reviewer made or checked every screening and charting decision and is responsible for the content. **[CHECK journal policy wording.]**
+The human reviewer made or verified every screening and charting decision and takes full responsibility for the content; AI tools are not authors.
 
 ## 3. Results
 
@@ -306,7 +305,7 @@ South Asian cybercrime research has grown into a sizeable body of work in a few 
 ### Declarations
 - **Funding:** none.
 - **Competing interests:** none.
-- **Data and code availability:** [repository link].
+- **Data and code availability:** https://github.com/jeet42-byte/bangladesh-cybercrime-research (under `scoping-review/`).
 - **Author contributions (CRediT):** [CHECK].
 - **AI use:** see Section 2.9.
 
@@ -325,20 +324,20 @@ South Asian cybercrime research has grown into a sizeable body of work in a few 
 
 ### References
 
-Core methods references (checked by hand) and included studies (generated from OpenAlex — **[CHECK each against the original paper]**).
+Core methods references (verified) and included studies cited in the text (DOIs and repository/preprint records verified against source metadata; **[CHECK]** only full author name for `Shuvo, 2026` on OSF).
 
 - Ahmed, M. F. B., Miah, M. S. U., Bhowmik, A., & Sulaiman, J. B. (2021). Awareness to Deepfake: A resistance mechanism to Deepfake. *International Congress of Advanced Technology and Engineering (ICOTEN)*, 1–5. https://doi.org/10.1109/icoten52080.2021.9493549
 - Akter, S., Miah, A., Tasneem, S., Khan, S. U., & Riaz, A. (2024). The Perpetual Misery: The Plights of the Accused Under the Digital Security Act 2018 in Bangladesh. *SocArXiv (OSF Preprints)*. https://doi.org/10.31235/osf.io/f4a29
-- Amarasinghe, T. (2018). Policy Initiatives to Address the Problems Faced by Internet & Social Media Users in Relation to Online Harassment in India, Pakistan, Bangladesh & Cambodia. *SSRN Electronic Journal*.
+- Amarasinghe, T. (2018). Policy Initiatives to Address the Problems Faced by Internet & Social Media Users in Relation to Online Harassment in India, Pakistan, Bangladesh & Cambodia. *SSRN Electronic Journal*, Abstract ID 3275109. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3275109
 - Amin, R., & Asgar, A. R. (2026). Exploring the association between bullying and depression symptoms among adolescents in Bangladesh: Findings from nationally representative survey. *PLOS mental health.*, *3*(10), e0000722. https://doi.org/10.1371/journal.pmen.0000722
 - Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. *International Journal of Social Research Methodology*, 8(1), 19–32.
 - Arman, T. U., & Zannat, Z. (2023). Cyber-Radicalization: A New Breeding Ground for Violent Extremism in Bangladesh?. *International Journal of Research and Innovation in Social Science*, *VII*(IX), 1973–1990. https://doi.org/10.47772/ijriss.2023.71060
 - Ferdous, A. (2026). Between silence and the state: Victim-survivors’ justice journeys in cases of image-based abuse and sextortion in Bangladesh. *International Review of Victimology*. https://doi.org/10.1177/02697580261481849
 - Hasem, A. (2025). From Cyberbullying to Human Rights: A Legal and Ethical Analysis of LGBTQIA+ Online Harassment in India and Bangladesh. *INTERNATIONAL JOURNAL OF RESEARCH AND ANALYTICAL REVIEWS*, *12*(3). https://doi.org/10.56975/ijrar.v12i3.320926
-- Holt, T. J., & Bossler, A. M. (2014). An assessment of the current state of cybercrime scholarship. *Deviant Behavior*, 35(1), 20–40.
+- Holt, T. J., & Bossler, A. M. (2014). An assessment of the current state of cybercrime scholarship. *Deviant Behavior*, 35(1), 20–40. https://doi.org/10.1080/01639625.2013.822209
 - Hossain, M. F., & Arifuzzaman, M. (2022). Gang-based Cybercrime of Juvenile Society in Bangladesh: Challenges and Remedies. *GLOBAL MAINSTREAM JOURNAL*, *1*(3), 9–16. https://doi.org/10.62304/jldpss.v1i03.40
 - Hossain, S. (2026). A Comparative Legal Analysis of Deepfake Evidence in Bangladesh. *Iconic Research and Engineering Journals*, *10*(3), 249–262. https://doi.org/10.64388/irev10i3-1722738
-- Kamal, S. (2024). Women Victimization in Social Networking Sites in Bangladesh. *International Journal of Innovative Science and Research Technology (IJISRT)*, 1047–1052. https://doi.org/10.38124/ijisrt/ijisrt24nov447
+- Kamal, S. B. (2024). Women Victimization in Social Networking Sites in Bangladesh. *International Journal of Innovative Science and Research Technology (IJISRT)*, *9*(11), 1047–1052. https://doi.org/10.38124/ijisrt/ijisrt24nov447
 - Koly, K. N., Islam, M. S., Potenza, M. N., Mahumud, R. A., Islam, M. S., Uddin, M. S., Sarwar, M. A. H., Begum, F., & Reidpath, D. D. (2023). Psychosocial health of school-going adolescents during the COVID-19 pandemic: Findings from a nationwide survey in Bangladesh. *PLoS ONE*, *18*(3), e0283374. https://doi.org/10.1371/journal.pone.0283374
 - Lee, D. D., & Seung, H. S. (1999). Learning the parts of objects by non-negative matrix factorization. *Nature*, 401, 788–791.
 - Levac, D., Colquhoun, H., & O'Brien, K. K. (2010). Scoping studies: advancing the methodology. *Implementation Science*, 5, 69.
@@ -364,12 +363,12 @@ Core methods references (checked by hand) and included studies (generated from O
 - Shahjahan, H., Sarkar, A. A., Shahid, S. F. B., & Morshed, N. M. (2025). Adaptation and Validation of the Bullying and Cyberbullying Scale for Adolescents in Bangla. *Brain and Behavior*, *15*(12), e71093. https://doi.org/10.1002/brb3.71093
 - Sheikh, M. M. R., & AKhi, A. S. (2026). Technology-Facilitated Gender-Based Violence in Bangladesh: A Scoping Review of Manifestations, Drivers and Responses Through a Masculinities Lens. *Open Science Framework*. https://doi.org/10.17605/osf.io/fj9q2
 - Sheikh, T., Afroj, S., & Iqbal, F. (2024). Admissibility of Digital Evidence in Court: In Light of Changes in Bangladesh Evidence Law. *International journal of research and scientific innovation*, *XI*(VIII), 1617–1627. https://doi.org/10.51244/ijrsi.2024.1108124
-- Shuvo (2026). Cyber Threats in South Asian Mobile Financial Services: A Systematic Review of Fraud Risks, Detection Methods, and Policy Responses (2020–2026). https://doi.org/10.17605/osf.io/nw2ts
+- Shuvo (2026). Cyber Threats in South Asian Mobile Financial Services: A Systematic Review of Fraud Risks, Detection Methods, and Policy Responses (2020–2026). *Open Science Framework* **[CHECK full author name on OSF]**. https://doi.org/10.17605/osf.io/nw2ts
 - Sultana, S., Deb, M., Bhattacharjee, A., Hasan, S., Alam, S. M. R., Chakraborty, T., Roy, P., Ahmed, S. F., Moitra, A., Amin, M. A., Islam, A. N., & Ahmed, S. I. (2021). ‘Unmochon’: A Tool to Combat Online Sexual Harassment over Facebook Messenger. *CHI Conference on Human Factors in Computing Systems*, 1–18. https://doi.org/10.1145/3411764.3445154
 - Sultana, S., Saha, P., Nowsher, N., Ritu, S. A., Sultana, Z., Ahmed, S. I., & Haque, S. M. T. (2026). Perception of Deepfakes among Bangladeshi Women. *CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)*, 1–5. https://doi.org/10.1145/3772363.3798586
 - Swaqeeb, M. N. (2026). Explainable and Adaptive Machine Learning for Fraud Risk Detection in Bangladesh's Digital Banking Ecosystem. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2610.39556
 - Tricco, A. C., et al. (2018). PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation. *Annals of Internal Medicine*, 169(7), 467–473.
-- Tripathi, S. (2022). Women and Online Harassment. *Feminist Dissent*, 133–158. https://doi.org/10.31273/fd.n6.2022.1265
+- Tripathi, S. (2022). Women and Online Harassment. *Feminist Dissent*, (6), 133–158. https://doi.org/10.31273/fd.n6.2022.1265
 - Tuhin, M. A. H., Azam, S. A., Alam, M. K., & Dey, P. K. (2025). Investment Scam Ecosystem in Bangladesh and Its Links to Human Trafficking and Illicit Finance. *Research Square*. https://doi.org/10.21203/rs.3.rs-8122108/v1
 - Ullah, R. (2017). Cyber Attack As A National Security Threat: South Asian Perspective. *JOURNAL OF SOCIAL HUMANITIES AND ADMINISTRATIVE SCIENCES*, *3*(5), 27–34. https://doi.org/10.31589/joshas.20
 - Yeasmin, F., & Wu, X. (2021). Determinants of Cybercrime and its Impact on eCommerce Development in Bangladesh. *Journal of Management and Humanity Research*, *06*, 19–45. https://doi.org/10.22457/jmhr.v06a02132
