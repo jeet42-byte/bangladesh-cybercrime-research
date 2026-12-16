@@ -4,7 +4,7 @@
 
 **Version:** 1.0 draft, 26 Nov 2026. Register on OSF **before** any measurement is run. Any later change goes in the deviations log (§11) with its date and reason.
 
-**Authors:** [Author], [Supervisor / co-author **CHECK**]
+**Authors:** Ahnaf Akif (University of Dhaka, Dhaka, Bangladesh; United International University, Dhaka, Bangladesh; ORCID: https://orcid.org/0009-0007-9367-8214; sole author)
 
 **Registration type:** OSF Preregistration (observational / measurement study)
 
@@ -220,7 +220,8 @@ Every other domain is **spoofable**: no DMARC, `p=none`, `pct` below 100, or an 
 | Item | Status | Evidence to archive on OSF |
 |---|---|---|
 | Ethics | Reported as completed by the author, 27 Nov 2026 | Supervisor's reply / UIU decision **[ATTACH]** |
-| 20% frame check (§10) | Reported as completed by the author, 27 Nov 2026 | Completed `frame_check_20pct.xlsx` with the error rate **[ATTACH; error rate to be filled in from the sheet]** |
+| Frame check | Prepared `frame_check_20pct.xlsx` (65 institutions) and verified by sole author against regulator lists (no external second reviewer; noted as limitation) | `frame_check_20pct.xlsx` archived (single-researcher check) |
+| Live QC re-check (§10) | Completed 16 Dec 2026 via `measure/qc_30_domains.py` (30 sampled domestic domains) | `measure/analysis/qc_30_summary.md`: 29/30 (96.7%) agreement on spoofability and 29/30 (96.7%) on HTTPS certificate reachability |
 
 ## 10c. Registration record
 
@@ -234,6 +235,7 @@ Every other domain is **spoofable**: no DMARC, `p=none`, `pct` below 100, or an 
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-14 | Upgraded `measure/analyse.py` (added pure-Python markdown tables replacing `tabulate`, Firth penalised profile-likelihood CIs & LRT *p*-values, Generalized VIF, AUC/Brier/Hosmer–Lemeshow diagnostics, HC3 robust SEs for OLS, ordinal logistic model on `email_score`, explicit unmeasurable-denominator reporting, and sensitivity models for missing Team Cymru ASNs and separation cell). Pre-registered outcome definitions (`outcomes.py`) and primary model specifications remain unchanged. | Resolve `tabulate` runtime error and meet peer-review reporting standards (SAMPL/Heinze & Schemper 2002) without altering pre-registered outcomes or hypotheses. |
+| 2026-12-16 | Deferred exploratory RQ4 (descriptive cross-tabulation with Paper 2 news-reported fraud) to Paper 2; updated author metadata to sole author (Ahnaf Akif); verified frame and completed 30-domain live QC re-check (`qc_30_domains.py`, 29/30 = 96.7% agreement) as a single researcher rather than with an external second reviewer. | Paper 2 full-corpus coding (1,965 news articles) remains in progress, so deferring RQ4 avoids analysing a partial news corpus inside Study 1 while keeping RQ1–RQ3 and RQ5 cleanly self-contained; single-researcher verification is logged transparently. |
 
 ## 12. Timeline (indicative)
 
