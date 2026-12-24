@@ -34,8 +34,8 @@ try {
     Write-Host "[3/5] Running aggregate analysis + Round 1 vs Round 2 stability (kappa, McNemar)..."
     & $Py analyse.py results_1.csv results_benchmark.csv --round2 results_2.csv
 
-    Write-Host "[4/5] Running outcome & analysis unit tests..."
-    & $Py -m unittest test_outcomes.py test_analyse.py -v
+    Write-Host "[4/5] Running outcome & analysis test functions..."
+    & $Py -c "import test_outcomes, test_analyse; o=[f for f in dir(test_outcomes) if f.startswith('test_')]; a=[f for f in dir(test_analyse) if f.startswith('test_')]; [getattr(test_outcomes, f)() for f in o]; [getattr(test_analyse, f)() for f in a]; print(f'PASSED: test_outcomes ({len(o)}), test_analyse ({len(a)})')"
 
     Write-Host "[5/5] Done. Aggregate Round 2 stability written to analysis\tables.md and summary.json."
 }

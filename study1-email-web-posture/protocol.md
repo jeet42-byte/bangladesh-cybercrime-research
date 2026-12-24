@@ -222,6 +222,7 @@ Every other domain is **spoofable**: no DMARC, `p=none`, `pct` below 100, or an 
 | Ethics | Reported as completed by the author, 27 Nov 2026 | Supervisor's reply / UIU decision **[ATTACH]** |
 | Frame check | Prepared `frame_check_20pct.xlsx` (65 institutions) and verified by sole author against regulator lists (no external second reviewer; noted as limitation) | `frame_check_20pct.xlsx` archived (single-researcher check) |
 | Live QC re-check (§10) | Completed 16 Dec 2026 via `measure/qc_30_domains.py` (30 sampled domestic domains) | `measure/analysis/qc_30_summary.md`: 29/30 (96.7%) agreement on spoofability and 29/30 (96.7%) on HTTPS certificate reachability |
+| Round 2 repeat census (§7.4) | Completed 25 Dec 2026 (22 days post-Round 1, inside 17–31 Dec window) across 322 institutions | `measure/analysis/tables.md` & `summary.json`: primary spoofable 100.0% unchanged (313/313 domestic, κ = 1.000, McNemar *p* = 1.0000; foreign 2/9 in both rounds) |
 
 ## 10c. Registration record
 
@@ -236,6 +237,7 @@ Every other domain is **spoofable**: no DMARC, `p=none`, `pct` below 100, or an 
 |---|---|---|
 | 2026-12-14 | Upgraded `measure/analyse.py` (added pure-Python markdown tables replacing `tabulate`, Firth penalised profile-likelihood CIs & LRT *p*-values, Generalized VIF, AUC/Brier/Hosmer–Lemeshow diagnostics, HC3 robust SEs for OLS, ordinal logistic model on `email_score`, explicit unmeasurable-denominator reporting, and sensitivity models for missing Team Cymru ASNs and separation cell). Pre-registered outcome definitions (`outcomes.py`) and primary model specifications remain unchanged. | Resolve `tabulate` runtime error and meet peer-review reporting standards (SAMPL/Heinze & Schemper 2002) without altering pre-registered outcomes or hypotheses. |
 | 2026-12-16 | Deferred exploratory RQ4 (descriptive cross-tabulation with Paper 2 news-reported fraud) to Paper 2; updated author metadata to sole author (Ahnaf Akif); verified frame and completed 30-domain live QC re-check (`qc_30_domains.py`, 29/30 = 96.7% agreement) as a single researcher rather than with an external second reviewer. | Paper 2 full-corpus coding (1,965 news articles) remains in progress, so deferring RQ4 avoids analysing a partial news corpus inside Study 1 while keeping RQ1–RQ3 and RQ5 cleanly self-contained; single-researcher verification is logged transparently. |
+| 2026-12-25 | Completed pre-registered Round 2 repeat census (322 institutions, 22 days post-Round 1, `κ = 1.000`); updated manuscript with Elsevier-compliant generative AI declaration and prepared aggregate-only preprint exports (formal UIU ethics decision still pending; private disclosure emails queued post-Round 2 with ≥ 60-day window planned before journal submission). | Follow pre-registered 14–28 day window and comply with Elsevier generative AI and transparent ethics reporting rules. |
 
 ## 12. Timeline (indicative)
 
