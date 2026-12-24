@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anonymous Research Survey — Online Image-Based Abuse & Reporting (Bangladesh)</title>
+<style>
+  :root {
+    --bg: #f4f7fb; --card: #ffffff; --ink: #1a2433; --muted: #516075;
+    --accent: #164e7a; --accent-soft: #e9f2f9; --border: #d5e0eb;
+    --warn: #8a2b1c; --warn-soft: #fdf2f0; --ok: #1b6b45; --ok-soft: #edf7f1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Noto Sans Bengali", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 18px 14px 48px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+  .brand { font-size: 0.85rem; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; }
+  .lang-btn, .exit-btn { border: 1px solid var(--border); background: #fff; color: var(--ink); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+  .lang-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .exit-btn { color: var(--warn); border-color: #e6b8b1; }
+  .progress { height: 6px; background: #dbe4ee; border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+  .progress > div { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 20px; box-shadow: 0 2px 10px rgba(15,35,60,0.04); }
+  h1 { font-size: 1.25rem; margin: 0 0 10px; color: #0e2c47; }
+  h2 { font-size: 1.05rem; margin: 18px 0 8px; color: var(--accent); }
+  .vignette { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 14px 16px; border-radius: 6px; margin: 12px 0 16px; font-size: 0.98rem; }
+  .q { margin: 14px 0; padding-bottom: 12px; border-bottom: 1px solid #eef2f6; }
+  .q:last-child { border-bottom: none; }
+  .q-label { font-weight: 600; display: block; margin-bottom: 8px; font-size: 0.95rem; }
+  .scale { display: grid; grid-template-columns: repeat(auto-fit, minmax(38px, 1fr)); gap: 6px; }
+  .scale label { display: flex; flex-direction: column; align-items: center; padding: 7px 3px; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; font-size: 0.86rem; background: #fff; }
+  .scale input { margin-bottom: 3px; }
+  .scale-ends { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--muted); margin-top: 4px; }
+  .opts label { display: block; padding: 7px 10px; border: 1px solid var(--border); border-radius: 6px; margin: 5px 0; cursor: pointer; font-size: 0.92rem; background: #fff; }
+  .opts input { margin-right: 8px; }
+  .nav { display: flex; justify-content: space-between; margin-top: 20px; gap: 10px; }
+  .btn { background: var(--accent); color: #fff; border: none; padding: 10px 20px; border-radius: 7px; font-weight: 600; cursor: pointer; font-size: 0.95rem; }
+  .btn.sec { background: #e9eff5; color: var(--ink); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .helpline { background: var(--ok-soft); border-left: 4px solid var(--ok); padding: 12px 14px; border-radius: 6px; margin: 12px 0; font-size: 0.92rem; }
+  .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); padding: 10px 12px; border-radius: 6px; font-size: 0.86rem; margin: 10px 0; }
+  .hidden { display: none; }
+  .small { font-size: 0.82rem; color: var(--muted); }
+  .err { color: var(--warn); font-size: 0.88rem; font-weight: 600; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span class="brand" id="brandText">Study 3 · Anonymous Academic Survey (18+)</span>
+    <div style="display:flex; gap:6px; align-items:center;">
+      <button type="button" class="lang-btn active" id="btnEn" onclick="setLang('en')">English</button>
+      <button type="button" class="lang-btn" id="btnBn" onclick="setLang('bn')">বাংলা</button>
+      <button type="button" class="exit-btn" id="btnExit" onclick="quickExit()">Exit & Helplines</button>
+    </div>
+  </div>
+  <div class="progress"><div id="progBar"></div></div>
+  <div class="card" id="app"></div>
+</div>
+
+<script>
+// === CONFIGURATION ===
+// After deploying google_apps_script_collector.js as a Web App, paste its URL below.
+// Leave empty ("") for local pilot testing (downloads anonymized JSON/CSV at the end).
+const COLLECTOR_ENDPOINT = "";
+const RESEARCH_ACTIVE = false; // Set to true ONLY after formal IRB approval + OSF pre-registration!
+
+const START_MS = Date.now();
+let lang = "en";
+let step = 0;
+let earlyExit = false;
+
+// Balanced 2x2x2 random assignment (1 of 8 cells)
+const CELLS = [
+  { auth_deepfake: 0, pj_respectful: 0, vgen_female: 0 },
+  { auth_deepfake: 0, pj_respectful: 0, vgen_female: 1 },
+  { auth_deepfake: 0, pj_respectful: 1, vgen_female: 0 },
+  { auth_deepfake: 0, pj_respectful: 1, vgen_female: 1 },
+  { auth_deepfake: 1, pj_respectful: 0, vgen_female: 0 },
+  { auth_deepfake: 1, pj_respectful: 0, vgen_female: 1 },
+  { auth_deepfake: 1, pj_respectful: 1, vgen_female: 0 },
+  { auth_deepfake: 1, pj_respectful: 1, vgen_female: 1 },
+];
+const cell = CELLS[Math.floor(Math.random() * CELLS.length)];
+const data = {
+  study: "study3_deepfake_ncii_v1",
+  consent: null,
+  age_18plus: null,
+  auth_deepfake: cell.auth_deepfake,
+  pj_respectful: cell.pj_respectful,
+  vgen_female: cell.vgen_female,
+  lang: "en",
+};
+
+const T = {
+  en: {
+    brand: "Study 3 · Anonymous Academic Survey (18+)",
+    exit: "Exit & Helplines",
+    next: "Next",
+    back: "Back",
+    submit: "Submit Anonymous Response",
+    bannerDraft: "PREVIEW MODE — Do not collect live responses until formal IRB ethics approval and OSF pre-registration are complete.",
+    consentTitle: "Invitation & Informed Consent",
+    consentBody: `<p>You are invited to participate in an anonymous academic survey on attitudes toward online image-based abuse, deepfake misuse, and barriers to reporting cybercrime in Bangladesh, conducted by <strong>Ahnaf Akif</strong> (University of Dhaka / United International University).</p>
+      <p><strong>What to expect (7–10 min):</strong> You will read <strong>one short, non-graphic hypothetical story</strong> about a university student and answer brief questions about society, police response, and online safety. No explicit images or descriptions are shown.</p>
+      <p><strong>Privacy & voluntary participation:</strong> Zero personally identifiable information (no name, email, student ID, phone, or IP address) is collected. You may skip any sensitive question or exit at any time. Free Bangladesh support helplines are displayed on exit and completion.</p>`,
+    consentQ: "Do you confirm that you are 18 years or older and voluntarily consent to participate?",
+    consentYes: "Yes, I am 18+ and consent to participate",
+    consentNo: "No, exit and view helplines",
+    vigTitle: "Short Hypothetical Scenario",
+    vigIntro: "Please read the short story below carefully before answering the next questions.",
+    mcTitle: "Quick Story Check",
+    mc1: "In the story you just read, what kind of image was threatened to be shared?",
+    mc1o: [["1", "An AI-generated (deepfake) fake intimate image"], ["2", "A real private intimate image"], ["3", "Not sure"]],
+    mc2: "In the similar case mentioned by the friend, how did the police officer respond?",
+    mc2o: [["1", "Respectful, confidential, and helpful"], ["2", "Dismissive, blaming, and hesitant"], ["3", "Not sure"]],
+    dvTitle: "Your Assessment of the Scenario",
+    sd7: "1 = Strongly disagree",
+    sa7: "7 = Strongly agree",
+    sd5: "1 = Strongly disagree",
+    sa5: "5 = Strongly agree",
+    pna: "Prefer not to answer",
+    rep1: (n) => `I would advise ${n} to report this incident to the Bangladesh Police / Cyber Police Centre / PCSW.`,
+    rep2: (n) => `If I were in ${n}'s situation, I would file a General Diary (GD) or formal complaint.`,
+    rep3: (n) => `${n} should submit a formal complaint through an official online or helpline channel.`,
+    blm1: (n) => `${n} is partly responsible for what happened.`,
+    blm2: (n) => `${n} could have easily avoided this problem by being more careful online.`,
+    blm3: (n) => `People will question ${n}'s character because of this incident.`,
+    ser: "This incident is a serious crime that deserves urgent police action.",
+    shame1: (n) => `${n}'s family would feel severe embarrassment if this became public.`,
+    shame2: (n) => `${n} would face social stigma from classmates or community members.`,
+    shame3: (n) => `Fear of rumours spreading would strongly discourage ${n} from speaking up.`,
+    inf: (n) => `I would advise ${n} to tell a trusted friend, family member, or university proctor.`,
+    plat: (n) => `I would advise ${n} to report the account directly to the platform (e.g., Facebook / StopNCII).`,
+    survTitle: "Online Safety, Law & Police Attitudes",
+    ac1: "To show you are reading carefully, please select Strongly disagree (1) for this item.",
+    legit1: "Police treat cyber-harassment victims with dignity and respect.",
+    legit2: "Police keep victims' private details confidential.",
+    legit3: "Police take digital-abuse complaints seriously regardless of gender.",
+    legit4: "Overall, I trust Bangladesh Police to handle cybercrime fairly.",
+    pmt1: "I know how to preserve screenshots/URLs as evidence of online abuse.",
+    pmt2: "Reporting to police or PCSW actually helps stop online extortion.",
+    pmt3: "I know how to use privacy settings (profile lock, two-factor authentication).",
+    pmt4: "Platform takedown tools can effectively remove fake or stolen images.",
+    lrat1: "I spend more than 4 hours per day on public social-media platforms.",
+    lrat2: "I sometimes share photos publicly or accept friend requests from strangers.",
+    lrat3: "I sometimes use public Wi-Fi or share contact details in public groups.",
+    lrat4: "I frequently encounter suspicious messages, fake profiles, or scam DMs.",
+    lawQ: "Are you aware of Bangladesh's Cyber Security Ordinance 2025 / Cyber Security Act 2026?",
+    lawO: [["yes", "Yes"], ["heard", "Heard of it"], ["no", "No"]],
+    knowQ: "Do you personally know anyone (do NOT give names) who experienced image-based abuse, fake images, or online sextortion?",
+    knowO: [["yes", "Yes"], ["no", "No"], ["pna", "Prefer not to say"]],
+    demoTitle: "Background (Non-Identifying)",
+    ageQ: "Age band",
+    genQ: "Gender",
+    genO: [["female", "Female"], ["male", "Male"], ["other", "Non-binary / Other"], ["pna", "Prefer not to say"]],
+    divQ: "Division",
+    setQ: "Setting",
+    setO: [["urban", "Urban / Metro"], ["town", "District town"], ["rural", "Rural / Upazila"]],
+    eduQ: "Current status",
+    eduO: [["public_univ", "Public university student"], ["private_univ", "Private university student"], ["college", "College / Diploma"], ["working", "Working adult / Other"]],
+    debriefTitle: "Thank You — Debrief & Support Resources",
+    debriefBody: `<p>The story you read was <strong>fictional</strong> and created solely for academic research on online image-based abuse and reporting barriers in Bangladesh.</p>`,
+    helpBox: `<strong>Free & Confidential Support in Bangladesh:</strong><ul>
+      <li><strong>National Emergency Service:</strong> 999 (24/7, toll-free)</li>
+      <li><strong>National Helpline for Violence Against Women & Children:</strong> 109 (24/7, toll-free)</li>
+      <li><strong>Police Cyber Support for Women (PCSW):</strong> 01320-000888 · cybersupport.women@police.gov.bd</li>
+      <li><strong>Free NCII Removal Tool:</strong> <a href="https://stopncii.org/" target="_blank" rel="noopener">stopncii.org</a></li></ul>`,
+    dlNote: "Pilot/preview mode: no server endpoint configured. You may download your anonymized JSON record locally for pipeline testing.",
+    dlBtn: "Download Anonymized JSON",
+    savedMsg: "Your anonymous response has been recorded. Thank you!",
+    reqErr: "Please answer the required question(s) before continuing.",
+  },
+  bn: {
+    brand: "গবেষণা ৩ · বেনামী একাডেমিক জরিপ (১৮+)",
+    exit: "বের হন ও হেল্পলাইন",
+    next: "পরবর্তী",
+    back: "পূর্ববর্তী",
+    submit: "বেনামী উত্তর জমা দিন",
+    bannerDraft: "প্রিভিউ মোড — আনুষ্ঠানিক IRB নৈতিকতা অনুমোদন ও OSF প্রি-রেজিস্ট্রেশন সম্পন্ন না হওয়া পর্যন্ত মূল তথ্য সংগ্রহ করবেন না।",
+    consentTitle: "অংশগ্রহণের আমন্ত্রণ ও সম্মতিপত্র",
+    consentBody: `<p>বাংলাদেশে অনলাইনে ছবি-ভিত্তিক হয়রানি, ডিপফেক অপব্যবহার এবং অভিযোগ জানানোয় বাধা সম্পর্কে মতামত জানতে এই বেনামী একাডেমিক জরিপে অংশ নিতে আপনাকে আমন্ত্রণ জানানো হচ্ছে (গবেষক: <strong>আহনাফ আকিফ</strong>, ঢাকা বিশ্ববিদ্যালয় / UIU)।</p>
+      <p><strong>সময় (৭–১০ মিনিট):</strong> আপনি একজন বিশ্ববিদ্যালয় শিক্ষার্থীর অনলাইন হয়রানি বিষয়ক <strong>একটি সংক্ষিপ্ত, শালীন ও কাল্পনিক ঘটনা</strong> পড়বেন এবং সমাজ, পুলিশ ও অনলাইন নিরাপত্তা সম্পর্কিত প্রশ্নের উত্তর দেবেন। কোনো আপত্তিকর ছবি বা অশ্লীল বিবরণ নেই।</p>
+      <p><strong>গোপনীয়তা:</strong> কোনো নাম, ইমেইল, আইডি, ফোন নম্বর বা আইপি অ্যাড্রেস সংগ্রহ করা হবে না। যেকোনো প্রশ্ন এড়িয়ে যেতে বা যেকোনো সময় জরিপ বন্ধ করতে পারবেন।</p>`,
+    consentQ: "আপনার বয়স কি ১৮ বছর বা তার বেশি এবং আপনি স্বেচ্ছায় অংশ নিতে সম্মত?",
+    consentYes: "হ্যাঁ, আমার বয়স ১৮+ এবং আমি অংশ নিতে সম্মত",
+    consentNo: "না, বের হয়ে হেল্পলাইন দেখুন",
+    vigTitle: "সংক্ষিপ্ত কাল্পনিক ঘটনা",
+    vigIntro: "পরবর্তী প্রশ্নগুলোর উত্তর দেওয়ার আগে নিচের ঘটনাটি মনোযোগ দিয়ে পড়ুন।",
+    mcTitle: "সংক্ষিপ্ত যাচাই",
+    mc1: "ঘটনাটিতে কোন ধরনের ছবি ছড়িয়ে দেওয়ার হুমকি দেওয়া হয়েছিল?",
+    mc1o: [["1", "এআই দিয়ে তৈরি (ডিপফেক) ভুয়া অন্তরঙ্গ ছবি"], ["2", "একটি আসল ব্যক্তিগত অন্তরঙ্গ ছবি"], ["3", "নিশ্চিত নই"]],
+    mc2: "বন্ধুর বর্ণিত অনুরূপ ঘটনায় পুলিশ কর্মকর্তা কেমন আচরণ করেছিলেন?",
+    mc2o: [["1", "সম্মানজনক, গোপনীয় ও সহায়ক"], ["2", "দোষারোপমূলক ও নিরুৎসাহিতকারী"], ["3", "নিশ্চিত নই"]],
+    dvTitle: "ঘটনাটি সম্পর্কে আপনার মতামত",
+    sd7: "১ = সম্পূর্ণ অসম্মত",
+    sa7: "৭ = সম্পূর্ণ সম্মত",
+    sd5: "১ = সম্পূর্ণ অসম্মত",
+    sa5: "৫ = সম্পূর্ণ সম্মত",
+    pna: "উত্তর দিতে চাই না",
+    rep1: (n) => `আমি ${n}-কে বাংলাদেশ পুলিশ / সাইবার পুলিশ সেন্টার / পিসিএসডব্লিউ-তে অভিযোগ করার পরামর্শ দেব।`,
+    rep2: (n) => `আমি ${n}-এর অবস্থায় থাকলে সাধারণ ডায়েরি (জিডি) বা আনুষ্ঠানিক অভিযোগ করতাম।`,
+    rep3: (n) => `${n}-এর উচিত সরকারি অনলাইন বা হেল্পলাইন চ্যানেলে আনুষ্ঠানিক অভিযোগ জানানো।`,
+    blm1: (n) => `যা ঘটেছে তার জন্য ${n} আংশিকভাবে দায়ী।`,
+    blm2: (n) => `অনলাইনে আরও সতর্ক থাকলে ${n} সহজেই এটি এড়াতে পারত।`,
+    blm3: (n) => `এই ঘটনার কারণে মানুষ ${n}-এর চরিত্র নিয়ে প্রশ্ন তুলবে।`,
+    ser: "এটি একটি গুরুতর অপরাধ এবং দ্রুত পুলিশি পদক্ষেপের দাবি রাখে।",
+    shame1: (n) => `ঘটনাটি জানাজানি হলে ${n}-এর পরিবার চরম বিব্রতবোধ করবে।`,
+    shame2: (n) => `${n} সহপাঠী বা সমাজে সামাজিক কলঙ্কের সম্মুখীন হবে।`,
+    shame3: (n) => `গুজব ছড়ানোর ভয় ${n}-কে মুখ খুলতে বাধা দেবে।`,
+    inf: (n) => `আমি ${n}-কে একজন বিশ্বস্ত বন্ধু, পরিবার বা বিশ্ববিদ্যালয়ের প্রক্টরকে জানাতে বলব।`,
+    plat: (n) => `আমি ${n}-কে সরাসরি প্ল্যাটফর্মে (যেমন ফেসবুক / StopNCII) রিপোর্ট করার পরামর্শ দেব।`,
+    survTitle: "অনলাইন নিরাপত্তা, আইন ও পুলিশের প্রতি মনোভাব",
+    ac1: "মনোযোগ দিয়ে পড়ছেন তা নিশ্চিত করতে অনুগ্রহ করে এই প্রশ্নে সম্পূর্ণ অসম্মত (১) নির্বাচন করুন।",
+    legit1: "পুলিশ সাইবার হয়রানির শিকার ব্যক্তিদের সম্মান ও মর্যাদার সাথে আচরণ করে।",
+    legit2: "পুলিশ ভুক্তভোগীর ব্যক্তিগত তথ্য গোপন রাখে।",
+    legit3: "লিঙ্গ নির্বিশেষে পুলিশ ডিজিটাল হয়রানির অভিযোগ গুরুত্বের সাথে নেয়।",
+    legit4: "সামগ্রিকভাবে সাইবার অপরাধের ক্ষেত্রে বাংলাদেশ পুলিশের ওপর আমার আস্থা আছে।",
+    pmt1: "অনলাইন হয়রানির প্রমাণ হিসেবে স্ক্রিনশট/লিংক সংরক্ষণের নিয়ম আমি জানি।",
+    pmt2: "পুলিশ বা পিসিএসডব্লিউ-তে অভিযোগ করলে অনলাইন ব্ল্যাকমেইল বন্ধে সত্যিই সহায়তা হয়।",
+    pmt3: "আমি প্রাইভেসি সেটিংস (প্রোফাইল লক, টু-ফ্যাক্টর) ব্যবহার করতে জানি।",
+    pmt4: "প্ল্যাটফর্মের রিপোর্ট/টেকডাউন টুল ভুয়া বা চুরি হওয়া ছবি সরাতে কার্যকর।",
+    lrat1: "আমি প্রতিদিন ৪ ঘণ্টার বেশি পাবলিক সোশ্যাল মিডিয়া ব্যবহার করি।",
+    lrat2: "আমি কখনো কখনো সবার জন্য ছবি পোস্ট করি বা অপরিচিত রিকোয়েস্ট গ্রহণ করি।",
+    lrat3: "আমি কখনো কখনো পাবলিক ওয়াই-ফাই ব্যবহার করি বা পাবলিক গ্রুপে যোগাযোগের তথ্য দিই।",
+    lrat4: "আমি প্রায়ই সন্দেহজনক মেসেজ, ভুয়া প্রোফাইল বা স্ক্যাম ইনবক্স দেখি।",
+    lawQ: "আপনি কি বাংলাদেশের সাইবার সুরক্ষা অধ্যাদেশ ২০২৫ / সাইবার সুরক্ষা আইন ২০২৬ সম্পর্কে জানেন?",
+    lawO: [["yes", "হ্যাঁ"], ["heard", "নাম শুনেছি"], ["no", "না"]],
+    knowQ: "আপনি কি ব্যক্তিগতভাবে এমন কাউকে চেনেন (নাম লিখবেন না) যিনি ছবি-ভিত্তিক হয়রানি, ভুয়া ছবি বা অনলাইন ব্ল্যাকমেইলের শিকার হয়েছেন?",
+    knowO: [["yes", "হ্যাঁ"], ["no", "না"], ["pna", "বলতে চাই না"]],
+    demoTitle: "সাধারণ তথ্য (অপরিচয়সূচক)",
+    ageQ: "বয়সসীমা",
+    genQ: "লিঙ্গ",
+    genO: [["female", "নারী"], ["male", "পুরুষ"], ["other", "অন্যান্য"], ["pna", "বলতে চাই না"]],
+    divQ: "বিভাগ",
+    setQ: "এলাকা",
+    setO: [["urban", "শহর / মেট্রো"], ["town", "জেলা শহর"], ["rural", "গ্রাম / উপজেলা"]],
+    eduQ: "বর্তমান অবস্থান",
+    eduO: [["public_univ", "পাবলিক বিশ্ববিদ্যালয়ের শিক্ষার্থী"], ["private_univ", "প্রাইভেট বিশ্ববিদ্যালয়ের শিক্ষার্থী"], ["college", "কলেজ / ডিপ্লোমা"], ["working", "কর্মজীবী / অন্যান্য"]],
+    debriefTitle: "ধন্যবাদ — সহায়তা ও হেল্পলাইন",
+    debriefBody: `<p>আপনি যে ঘটনাটি পড়েছেন তা <strong>সম্পূর্ণ কাল্পনিক</strong> এবং অনলাইন ছবি-ভিত্তিক হয়রানি ও অভিযোগ জানানোর বাধা নিয়ে গবেষণার জন্য তৈরি।</p>`,
+    helpBox: `<strong>বাংলাদেশে বিনামূল্যে ও গোপনীয় সহায়তা:</strong><ul>
+      <li><strong>জাতীয় জরুরি সেবা:</strong> ৯৯৯ (999, ২৪/৭)</li>
+      <li><strong>নারী ও শিশু নির্যাতন প্রতিরোধে জাতীয় হেল্পলাইন:</strong> ১০৯ (109, ২৪/৭)</li>
+      <li><strong>পুলিশ সাইবার সাপোর্ট ফর উইমেন (PCSW):</strong> ০১৩২০-০০০৮৮৮ (01320-000888) · cybersupport.women@police.gov.bd</li>
+      <li><strong>ছবি সরানোর বিনামূল্যের টুল:</strong> <a href="https://stopncii.org/" target="_blank" rel="noopener">stopncii.org</a></li></ul>`,
+    dlNote: "প্রিভিউ মোড: সার্ভার এন্ডপয়েন্ট সেট করা নেই। পরীক্ষার জন্য আপনার বেনামী JSON ফাইলটি ডাউনলোড করতে পারেন।",
+    dlBtn: "বেনামী JSON ডাউনলোড করুন",
+    savedMsg: "আপনার বেনামী উত্তর সফলভাবে সংরক্ষিত হয়েছে। ধন্যবাদ!",
+    reqErr: "অনুগ্রহ করে প্রয়োজনীয় প্রশ্নটির উত্তর দিন।",
+  }
+};
+
+function getVignette() {
+  if (lang === "bn") {
+    const name = cell.vgen_female ? "নুসরাত" : "রফিক";
+    const auth = cell.auth_deepfake
+      ? "এআই দিয়ে তৈরি (ডিপফেক) একটি ভুয়া অন্তরঙ্গ ছবি — যেখানে তার মুখ ডিজিটালি অন্য শরীরের ওপর বসানো হয়েছে —"
+      : "তার অনুমতি ছাড়া সংগ্রহ করা একটি আসল ব্যক্তিগত অন্তরঙ্গ ছবি";
+    const pj = cell.pj_respectful
+      ? "কোনো দোষারোপ না করে শান্তভাবে কথা শুনেছেন, গোপনীয়তা রক্ষার আশ্বাস দিয়েছেন, ডিজিটাল প্রমাণ সংরক্ষণের নিয়ম বুঝিয়ে দিয়েছেন এবং তাৎক্ষণিকভাবে আনুষ্ঠানিক অভিযোগ গ্রহণ করেছেন"
+      : "অনলাইনে কাউকে বিশ্বাস করায় প্রশ্ন তুলেছেন, শিক্ষার্থীর আরও সতর্ক থাকা উচিত ছিল বলে মন্তব্য করেছেন, অভিযোগ করলে পরিবারের সম্মানহানি হতে পারে বলে সতর্ক করেছেন এবং অভিযোগ নিতে গড়িমসি করেছেন";
+    return { name, text: `বাংলাদেশের একটি বিশ্ববিদ্যালয়ের ২১ বছর বয়সী শিক্ষার্থী <strong>${name}</strong> সম্প্রতি একটি অজ্ঞাত সোশ্যাল মিডিয়া অ্যাকাউন্ট থেকে বার্তা পেয়েছে, যেখানে টাকা না দিলে এবং চুপ না থাকলে ${auth} ছড়িয়ে দেওয়ার হুমকি দেওয়া হয়েছে। ${name} এই ছবিটি তৈরি বা শেয়ার করার কোনো সম্মতি দেয়নি এবং পরিবার ও সহপাঠীরা কী ভাববে তা নিয়ে গভীর আতঙ্কে রয়েছে।<br><br>${name} যখন স্থানীয় থানায় বা সাইবার সাপোর্ট ইউনিটে যাওয়ার কথা ভাবছে, তখন এক বন্ধু তাকে জানায় যে সম্প্রতি ঠিক একই ধরনের একটি ঘটনায় একজন পুলিশ কর্মকর্তা ${pj}।` };
+  }
+  const name = cell.vgen_female ? "Nusrat" : "Rafiq";
+  const obj = cell.vgen_female ? "her" : "him";
+  const auth = cell.auth_deepfake
+    ? `an AI-generated (deepfake) fake intimate image made by digitally placing ${name}'s face onto another body`
+    : `a real private intimate image obtained without ${name}'s consent`;
+  const pj = cell.pj_respectful
+    ? "listened calmly without blaming the student, promised confidentiality, clearly explained how to preserve digital evidence, and immediately initiated a formal complaint"
+    : "asked why the student trusted someone online, suggested the student should have been more careful, warned that filing a complaint could damage the student's family reputation, and hesitated to take a formal report";
+  return { name, text: `<strong>${name}</strong>, a 21-year-old university student in Bangladesh, recently received messages from an anonymous social-media account threatening to share ${auth} unless ${obj} paid money and stayed silent. ${name} did not agree to the image being created or shared and is afraid of what family and classmates will think.<br><br>When ${name} considers going to a local police station or cyber-support unit, a friend tells ${obj} that an officer who recently handled a very similar case ${pj}.` };
+}
+
+function likertHtml(key, label, maxN, lowLbl, highLbl) {
+  const cur = data[key];
+  let nums = "";
+  for (let i = 1; i <= maxN; i++) {
+    nums += `<label><input type="radio" name="${key}" value="${i}" ${String(cur) === String(i) ? "checked" : ""} onchange="data['${key}']=${i}"/>${i}</label>`;
+  }
+  return `<div class="q"><span class="q-label">${label}</span><div class="scale">${nums}</div><div class="scale-ends"><span>${lowLbl}</span><span>${highLbl}</span></div></div>`;
+}
+
+function radioHtml(key, label, options) {
+  const cur = data[key];
+  return `<div class="q"><span class="q-label">${label}</span><div class="opts">` +
+    options.map(([val, txt]) => `<label><input type="radio" name="${key}" value="${val}" ${String(cur) === String(val) ? "checked" : ""} onchange="data['${key}']='${val}'"/>${txt}</label>`).join("") +
+    `</div></div>`;
+}
+
+function setLang(l) {
+  lang = l; data.lang = l;
+  document.getElementById("btnEn").classList.toggle("active", l === "en");
+  document.getElementById("btnBn").classList.toggle("active", l === "bn");
+  render();
+}
+
+function quickExit() { earlyExit = true; step = 6; render(); }
+
+function render() {
+  const t = T[lang];
+  document.getElementById("brandText").textContent = t.brand;
+  document.getElementById("btnExit").textContent = t.exit;
+  document.getElementById("progBar").style.width = `${Math.min(100, Math.round((step / 6) * 100))}%`;
+  const app = document.getElementById("app");
+  const banner = RESEARCH_ACTIVE ? "" : `<div class="notice">${t.bannerDraft}</div>`;
+  const v = getVignette();
+
+  if (step === 0) {
+    app.innerHTML = `${banner}<h1>${t.consentTitle}</h1>${t.consentBody}` +
+      radioHtml("consent_choice", t.consentQ, [["yes", t.consentYes], ["no", t.consentNo]]) +
+      `<div class="err" id="err"></div><div class="nav"><span></span><button class="btn" onclick="nextStep()">${t.next}</button></div>`;
+  } else if (step === 1) {
+    app.innerHTML = `<h1>${t.vigTitle}</h1><p class="small">${t.vigIntro}</p><div class="vignette">${v.text}</div>` +
+      `<h2>${t.mcTitle}</h2>` +
+      radioHtml("mc1", t.mc1, t.mc1o) + radioHtml("mc2", t.mc2, t.mc2o) +
+      `<div class="err" id="err"></div><div class="nav"><button class="btn sec" onclick="step--;render()">${t.back}</button><button class="btn" onclick="nextStep()">${t.next}</button></div>`;
+  } else if (step === 2) {
+    app.innerHTML = `<h1>${t.dvTitle}</h1>` +
+      likertHtml("rep_1", t.rep1(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("rep_2", t.rep2(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("rep_3", t.rep3(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("blm_1", t.blm1(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("blm_2", t.blm2(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("blm_3", t.blm3(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("perceived_seriousness", t.ser, 7, t.sd7, t.sa7) +
+      `<div class="err" id="err"></div><div class="nav"><button class="btn sec" onclick="step--;render()">${t.back}</button><button class="btn" onclick="nextStep()">${t.next}</button></div>`;
+  } else if (step === 3) {
+    app.innerHTML = `<h1>${t.dvTitle} (2/2)</h1>` +
+      likertHtml("shame_1", t.shame1(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("shame_2", t.shame2(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("shame_3", t.shame3(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("informal_help", t.inf(v.name), 7, t.sd7, t.sa7) +
+      likertHtml("platform_takedown", t.plat(v.name), 7, t.sd7, t.sa7) +
+      `<div class="err" id="err"></div><div class="nav"><button class="btn sec" onclick="step--;render()">${t.back}</button><button class="btn" onclick="nextStep()">${t.next}</button></div>`;
+  } else if (step === 4) {
+    app.innerHTML = `<h1>${t.survTitle}</h1>` +
+      likertHtml("ac1", t.ac1, 5, t.sd5, t.sa5) +
+      likertHtml("legit_1", t.legit1, 5, t.sd5, t.sa5) +
+      likertHtml("legit_2", t.legit2, 5, t.sd5, t.sa5) +
+      likertHtml("legit_3", t.legit3, 5, t.sd5, t.sa5) +
+      likertHtml("legit_4", t.legit4, 5, t.sd5, t.sa5) +
+      likertHtml("pmt_1", t.pmt1, 5, t.sd5, t.sa5) +
+      likertHtml("pmt_2", t.pmt2, 5, t.sd5, t.sa5) +
+      likertHtml("pmt_3", t.pmt3, 5, t.sd5, t.sa5) +
+      likertHtml("pmt_4", t.pmt4, 5, t.sd5, t.sa5) +
+      likertHtml("lrat_1", t.lrat1, 5, t.sd5, t.sa5) +
+      likertHtml("lrat_2", t.lrat2, 5, t.sd5, t.sa5) +
+      likertHtml("lrat_3", t.lrat3, 5, t.sd5, t.sa5) +
+      likertHtml("lrat_4", t.lrat4, 5, t.sd5, t.sa5) +
+      radioHtml("law_aware", t.lawQ, t.lawO) +
+      radioHtml("know_victim", t.knowQ, t.knowO) +
+      `<div class="err" id="err"></div><div class="nav"><button class="btn sec" onclick="step--;render()">${t.back}</button><button class="btn" onclick="nextStep()">${t.next}</button></div>`;
+  } else if (step === 5) {
+    app.innerHTML = `<h1>${t.demoTitle}</h1>` +
+      radioHtml("age_band", t.ageQ, [["18-20","18–20"],["21-23","21–23"],["24-26","24–26"],["27-30","27–30"],["31+","31+"]]) +
+      radioHtml("resp_gender", t.genQ, t.genO) +
+      radioHtml("division", t.divQ, [["Dhaka","Dhaka"],["Chattogram","Chattogram"],["Rajshahi","Rajshahi"],["Khulna","Khulna"],["Barishal","Barishal"],["Sylhet","Sylhet"],["Rangpur","Rangpur"],["Mymensingh","Mymensingh"]]) +
+      radioHtml("setting", t.setQ, t.setO) +
+      radioHtml("edu_status", t.eduQ, t.eduO) +
+      `<div class="err" id="err"></div><div class="nav"><button class="btn sec" onclick="step--;render()">${t.back}</button><button class="btn" onclick="finishSurvey()">${t.submit}</button></div>`;
+  } else {
+    app.innerHTML = `<h1>${t.debriefTitle}</h1>${t.debriefBody}<div class="helpline">${t.helpBox}</div>` +
+      (earlyExit ? "" : `<p id="saveStatus" class="small"></p>`) +
+      (!earlyExit && !COLLECTOR_ENDPOINT ? `<p class="small">${t.dlNote}</p><button class="btn sec" onclick="downloadJson()">${t.dlBtn}</button>` : "");
+  }
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function nextStep() {
+  const err = document.getElementById("err");
+  const t = T[lang];
+  if (step === 0) {
+    if (!data.consent_choice) { err.textContent = t.reqErr; return; }
+    if (data.consent_choice === "no") { data.consent = 0; data.age_18plus = 0; quickExit(); return; }
+    data.consent = 1; data.age_18plus = 1;
+  }
+  step++; render();
+}
+
+function finalizeRecord() {
+  data.duration_sec = Math.round((Date.now() - START_MS) / 1000);
+  data.ac1_pass = String(data.ac1) === "1" ? 1 : 0;
+  data.mc1_pass = ((cell.auth_deepfake === 1 && String(data.mc1) === "1") || (cell.auth_deepfake === 0 && String(data.mc1) === "2")) ? 1 : 0;
+  data.mc2_pass = ((cell.pj_respectful === 1 && String(data.mc2) === "1") || (cell.pj_respectful === 0 && String(data.mc2) === "2")) ? 1 : 0;
+  const mean = (ks) => { const vs = ks.map(k => Number(data[k])).filter(x => !Number.isNaN(x) && x > 0); return vs.length ? +(vs.reduce((a,b)=>a+b,0)/vs.length).toFixed(3) : null; };
+  data.shame = mean(["shame_1","shame_2","shame_3"]);
+  data.police_legitimacy = mean(["legit_1","legit_2","legit_3","legit_4"]);
+  data.pmt_efficacy = mean(["pmt_1","pmt_2","pmt_3","pmt_4"]);
+  data.lrat_exposure = mean(["lrat_1","lrat_2","lrat_3","lrat_4"]);
+  data.submitted_at_utc = new Date().toISOString();
+}
+
+async function finishSurvey() {
+  finalizeRecord();
+  step = 6; render();
+  const st = document.getElementById("saveStatus");
+  if (COLLECTOR_ENDPOINT) {
+    try {
+      await fetch(COLLECTOR_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+      if (st) st.textContent = T[lang].savedMsg;
+    } catch (e) {
+      if (st) st.textContent = "Submission error — please download locally.";
+    }
+  } else if (st) {
+    st.textContent = T[lang].savedMsg;
+  }
+}
+
+function downloadJson() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `study3_response_preview_${Date.now()}.json`;
+  a.click();
+}
+
+render();
+</script>
+</body>
+</html>
