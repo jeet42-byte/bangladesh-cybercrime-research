@@ -1,0 +1,25 @@
+{
+  "harvested_at_utc": "2026-12-24T20:59:14.677210+00:00",
+  "identified_openalex": 1300,
+  "identified_crossref": 400,
+  "identified_paper1_reconciled": 74,
+  "identified_total": 1774,
+  "duplicates_removed": 182,
+  "screened_unique": 1592,
+  "excluded_total": 521,
+  "excluded_by_reason": {
+    "technical_cv_detection_only": 210,
+    "off_topic_no_core_construct": 129,
+    "no_social_legal_criminological_lens": 106,
+    "missing_title": 50,
+    "political_deepfake_only": 18,
+    "doc_type:dataset": 6,
+    "doc_type:erratum": 1,
+    "doc_type:editorial": 1
+  },
+  "included_total": 1071,
+  "included_tier_a_bangladesh": 37,
+  "included_tier_b_south_asia_other": 385,
+  "included_tier_c_global": 649,
+  "unique_journals_included": 595
+}
