@@ -14,24 +14,24 @@ FIG_DIR = PAPER_DIR / "figures"
 FIG_MAP = {
     "[FIGURE_1_EMERGENCE]": (
         "fig1_annual_emergence.png",
-        "Figure 1. Annual volume of reported NCII, sextortion, and synthetic/deepfake incidents in Bangladeshi "
-        "news (2018–2026; n = 96 anonymised incident articles across six national outlets). AI deepfake cases rose "
-        "from 0/51 (2018–2022) to 8/45 (2023–2026; Fisher exact p = 0.0016).",
+        "Figure 1. Annual reported NCII, sextortion, and synthetic/deepfake incident articles (bars; n = 96) and "
+        "normalised incident rate per 100 cybercrime articles (dashed line, right axis) across six Bangladeshi outlets "
+        "(2018–2026; denominator N = 1,964). AI deepfake cases rose from 0/51 (2018–2022) to 8/45 (2023–2026; Fisher p = 0.00163).",
     ),
     "[FIGURE_2_PROFILE]": (
         "fig2_platform_justice_profile.png",
-        "Figure 2. (A) Primary platform mentioned and (B) harm, justice-pipeline, and legal-citation shares "
-        "with 95% Wilson confidence intervals (n = 96 anonymised Bangladeshi NCII/sextortion incidents).",
+        "Figure 2. (A) Primary platform mentioned (n = 96) and (B) harm, justice-pipeline, and legal-citation shares "
+        "with 95% Wilson confidence intervals (*PCSW denominator restricted to post-launch 2021–2026 articles, n = 84).",
     ),
     "[FIGURE_3_PCSW]": (
         "fig3_pcsw_2024_monthly.png",
         "Figure 3. Official monthly cyber-harassment complaints received by Bangladesh Police Cyber Support for "
-        "Women (PCSW, hotline 01320-000888) in 2024 (N = 9,117; BSS / Police HQ), contrasted with 0/96 (0.0%) "
-        "mentions across news-reported NCII/sextortion articles (2018–2026).",
+        "Women (PCSW, hotline 01320-000888) in 2024 (N = 9,117; BSS / Police HQ), contrasted with 0/84 (0.0%, "
+        "95% Wilson CI 0.0–4.4%) post-launch news-reported NCII/sextortion articles (2021–2026).",
     ),
     "[FIGURE_4_STATUTORY]": (
         "fig4_statutory_heatmap.png",
-        "Figure 4. Cross-jurisdictional NCII and deepfake statutory readiness rubric (10 criteria; 0 = absent, "
+        "Figure 4. Heuristic cross-jurisdictional NCII and deepfake statutory readiness rubric (10 criteria; 0 = absent, "
         "0.5 = partial/indirect, 1 = enacted) comparing Bangladesh (5.0/10) against India (8.0/10, incl. Feb 2026 "
         "2-hour takedown rule), UK (9.0/10), Australia (9.5/10), and the EU (10.0/10).",
     ),

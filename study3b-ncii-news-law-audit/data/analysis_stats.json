@@ -1,8 +1,215 @@
 {
+  "corpus_denominator": {
+    "total": 1964,
+    "bn": 1494,
+    "en": 470,
+    "by_outlet": {
+      "Dhaka Post": 724,
+      "Jagonews24": 709,
+      "The Business Standard": 249,
+      "The Daily Star": 169,
+      "Risingbd": 61,
+      "Dhaka Tribune": 52
+    },
+    "by_year": {
+      "2018": 105,
+      "2019": 84,
+      "2020": 188,
+      "2021": 333,
+      "2022": 294,
+      "2023": 282,
+      "2024": 288,
+      "2025": 215,
+      "2026": 175
+    }
+  },
+  "normalised_rate_by_lang": {
+    "bn_rate_pct": 6.09,
+    "en_rate_pct": 1.06,
+    "rate_ratio_bn_vs_en": 5.73,
+    "fisher_bn_vs_en_inc_rate": {
+      "table": [
+        [
+          91,
+          1403
+        ],
+        [
+          5,
+          465
+        ]
+      ],
+      "or": 6.03,
+      "or_inf": false,
+      "ci95_low": 2.47,
+      "ci95_high": 19.13,
+      "p": 0.0
+    }
+  },
+  "normalised_rate_by_year_pct": {
+    "2018": 5.71,
+    "2019": 1.19,
+    "2020": 2.66,
+    "2021": 7.21,
+    "2022": 5.1,
+    "2023": 4.61,
+    "2024": 4.51,
+    "2025": 3.72,
+    "2026": 6.29
+  },
   "n_incidents": 96,
+  "n_incidents_post2020_pcsw_eligible": 84,
   "n_commentary": 47,
-  "bn_incidents": 91,
-  "en_incidents": 5,
+  "pcsw_2021_2026_ci95": [
+    0.0,
+    4.4
+  ],
+  "deepfake_en_vs_bn_all_years": {
+    "table": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        87
+      ]
+    ],
+    "or": 74.14,
+    "or_inf": false,
+    "ci95_low": 5.85,
+    "ci95_high": 4324.64,
+    "p": 0.0001
+  },
+  "deepfake_en_vs_bn_2023_2026_only": {
+    "table": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        37
+      ]
+    ],
+    "or": null,
+    "or_inf": true,
+    "ci95_low": 4.11,
+    "ci95_high": null,
+    "p": 0.00047
+  },
+  "deepfake_2023_2026_vs_2018_2022": {
+    "table": [
+      [
+        8,
+        37
+      ],
+      [
+        0,
+        51
+      ]
+    ],
+    "or": null,
+    "or_inf": true,
+    "ci95_low": 2.16,
+    "ci95_high": null,
+    "p": 0.00163
+  },
+  "complete_case_shares": {
+    "female_of_specified_gender": "63/66 (95.5%)",
+    "known_partner_of_specified_offender": "36/43 (83.7%)",
+    "facebook_of_specified_platform": "50/65 (76.9%)",
+    "dhaka_of_specified_district": "15/56 (26.8%)"
+  },
+  "dup_amount_same_year_pairs": 2,
+  "baseline_overlap_n": 45,
+  "baseline_exact_sextortion_tag_n": 16,
+  "fisher_synthetic_vs_nonsyn": {
+    "arrest_reported": {
+      "table": [
+        [
+          13,
+          4
+        ],
+        [
+          60,
+          19
+        ]
+      ],
+      "or": 1.03,
+      "or_inf": false,
+      "ci95_low": 0.27,
+      "ci95_high": 4.85,
+      "p": 1.0
+    },
+    "case_or_gd_filed": {
+      "table": [
+        [
+          11,
+          6
+        ],
+        [
+          66,
+          13
+        ]
+      ],
+      "or": 0.37,
+      "or_inf": false,
+      "ci95_low": 0.1,
+      "ci95_high": 1.43,
+      "p": 0.09626
+    },
+    "victim_minor_cue": {
+      "table": [
+        [
+          3,
+          14
+        ],
+        [
+          10,
+          69
+        ]
+      ],
+      "or": 1.47,
+      "or_inf": false,
+      "ci95_low": 0.23,
+      "ci95_high": 6.78,
+      "p": 0.69551
+    },
+    "victim_student_cue": {
+      "table": [
+        [
+          6,
+          11
+        ],
+        [
+          36,
+          43
+        ]
+      ],
+      "or": 0.65,
+      "or_inf": false,
+      "ci95_low": 0.18,
+      "ci95_high": 2.16,
+      "p": 0.59143
+    },
+    "suicide_harm_mentioned": {
+      "table": [
+        [
+          1,
+          16
+        ],
+        [
+          7,
+          72
+        ]
+      ],
+      "or": 0.65,
+      "or_inf": false,
+      "ci95_low": 0.01,
+      "ci95_high": 5.63,
+      "p": 1.0
+    }
+  },
   "statutory_totals": {
     "Bangladesh (2012\u20132026)": 5.0,
     "India (IT/BNS/2026)": 8.0,
@@ -11,154 +218,5 @@
     "EU (DSA/Dir.2024)": 10.0
   },
   "pcsw_2024_total": 9117,
-  "pcsw_2024_mean": 759.8,
-  "fisher_synthetic_vs_nonsyn": {
-    "arrest_reported": {
-      "syn": "13/17",
-      "nonsyn": "60/79",
-      "or": 1.03,
-      "p": 1.0
-    },
-    "case_or_gd_filed": {
-      "syn": "11/17",
-      "nonsyn": "66/79",
-      "or": 0.36,
-      "p": 0.0963
-    },
-    "victim_minor_cue": {
-      "syn": "3/17",
-      "nonsyn": "10/79",
-      "or": 1.48,
-      "p": 0.6955
-    },
-    "victim_student_cue": {
-      "syn": "6/17",
-      "nonsyn": "36/79",
-      "or": 0.65,
-      "p": 0.5914
-    },
-    "suicide_harm_mentioned": {
-      "syn": "1/17",
-      "nonsyn": "7/79",
-      "or": 0.64,
-      "p": 1.0
-    }
-  },
-  "deepfake_en_vs_bn": {
-    "en": "4/5",
-    "bn": "4/91",
-    "or": 87.0,
-    "p": 0.0001
-  },
-  "deepfake_2023_2026_vs_2018_2022": {
-    "post23": "8/45",
-    "pre23": "0/51",
-    "p": 0.00163
-  },
-  "wilson_cis": {
-    "case_or_gd_filed": {
-      "k": 77,
-      "pct": 80.2,
-      "ci95": [
-        71.1,
-        86.9
-      ]
-    },
-    "arrest_reported": {
-      "k": 73,
-      "pct": 76.0,
-      "ci95": [
-        66.6,
-        83.5
-      ]
-    },
-    "tribunal_or_verdict": {
-      "k": 14,
-      "pct": 14.6,
-      "ci95": [
-        8.9,
-        23.0
-      ]
-    },
-    "pcsw_mentioned": {
-      "k": 0,
-      "pct": 0.0,
-      "ci95": [
-        0.0,
-        3.8
-      ]
-    },
-    "cid_or_cyber_police": {
-      "k": 28,
-      "pct": 29.2,
-      "ci95": [
-        21.0,
-        38.9
-      ]
-    },
-    "victim_minor_cue": {
-      "k": 13,
-      "pct": 13.5,
-      "ci95": [
-        8.1,
-        21.8
-      ]
-    },
-    "victim_student_cue": {
-      "k": 42,
-      "pct": 43.8,
-      "ci95": [
-        34.3,
-        53.7
-      ]
-    },
-    "suicide_harm_mentioned": {
-      "k": 8,
-      "pct": 8.3,
-      "ci95": [
-        4.3,
-        15.6
-      ]
-    },
-    "law_dsa_2018": {
-      "k": 17,
-      "pct": 17.7,
-      "ci95": [
-        11.4,
-        26.5
-      ]
-    },
-    "law_pornography_act": {
-      "k": 7,
-      "pct": 7.3,
-      "ci95": [
-        3.6,
-        14.3
-      ]
-    },
-    "law_csa_2023": {
-      "k": 1,
-      "pct": 1.0,
-      "ci95": [
-        0.2,
-        5.7
-      ]
-    },
-    "law_cso_2025": {
-      "k": 1,
-      "pct": 1.0,
-      "ci95": [
-        0.2,
-        5.7
-      ]
-    },
-    "law_evidence_act": {
-      "k": 0,
-      "pct": 0.0,
-      "ci95": [
-        0.0,
-        3.8
-      ]
-    }
-  }
+  "pcsw_2024_mean": 759.8
 }
