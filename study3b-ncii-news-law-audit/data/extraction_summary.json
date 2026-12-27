@@ -1,0 +1,117 @@
+{
+  "total_raw_articles": 1965,
+  "unique_dedup_articles": 1964,
+  "excluded_political_or_nonsexual_deepfake": 21,
+  "total_matched_anonymised": 143,
+  "incident_cases": 96,
+  "commentary_or_explainer": 47,
+  "by_year_all": {
+    "2018": 6,
+    "2019": 3,
+    "2020": 8,
+    "2021": 35,
+    "2022": 20,
+    "2023": 24,
+    "2024": 17,
+    "2025": 14,
+    "2026": 16
+  },
+  "by_year_incidents": {
+    "2018": 6,
+    "2019": 1,
+    "2020": 5,
+    "2021": 24,
+    "2022": 15,
+    "2023": 13,
+    "2024": 13,
+    "2025": 8,
+    "2026": 11
+  },
+  "by_language_all": {
+    "en": 13,
+    "bn": 130
+  },
+  "by_outlet_all": {
+    "Jagonews24": 71,
+    "Dhaka Post": 46,
+    "Risingbd": 13,
+    "The Business Standard": 8,
+    "The Daily Star": 4,
+    "Dhaka Tribune": 1
+  },
+  "incidents_media_type": {
+    "ai_deepfake": 8,
+    "non_synthetic_or_unspecified_intimate": 79,
+    "morphed_edited_fake": 9
+  },
+  "incidents_offense_type": {
+    "synthetic_ncii_or_abuse": 10,
+    "sextortion_blackmail": 60,
+    "non_consensual_intimate_sharing": 26
+  },
+  "incidents_platform": {
+    "facebook_messenger": 49,
+    "unspecified": 31,
+    "whatsapp_imo_telegram": 5,
+    "instagram_tiktok_snap": 4,
+    "youtube": 3,
+    "facebook": 1,
+    "other_social": 1,
+    "phone_sms_email": 1,
+    "website_porn_site": 1
+  },
+  "incidents_victim_gender": {
+    "female": 63,
+    "unspecified": 30,
+    "male": 2,
+    "mixed": 1
+  },
+  "incidents_offender_rel": {
+    "unspecified": 53,
+    "known_or_intimate_partner": 36,
+    "both_or_unclear": 4,
+    "stranger_or_fake_account": 3
+  },
+  "incidents_district": {
+    "Unspecified": 40,
+    "Dhaka": 15,
+    "Rajshahi": 6,
+    "Barishal": 5,
+    "Rangpur": 5,
+    "Chattogram": 4,
+    "Noakhali": 3,
+    "Narayanganj": 3,
+    "Satkhira": 2,
+    "Bagerhat": 1,
+    "Tangail": 1,
+    "Khulna": 1
+  },
+  "incidents_flags": {
+    "flag_deepfake": 8,
+    "flag_morph_edit": 10,
+    "flag_sextortion": 18,
+    "flag_ncii": 78,
+    "victim_minor_cue": 13,
+    "victim_student_cue": 42,
+    "money_demand_mentioned": 12,
+    "suicide_harm_mentioned": 8,
+    "case_or_gd_filed": 77,
+    "arrest_reported": 73,
+    "tribunal_or_verdict": 14,
+    "pcsw_mentioned": 0,
+    "cid_or_cyber_police": 28,
+    "law_pornography_act": 7,
+    "law_dsa_2018": 17,
+    "law_csa_2023": 1,
+    "law_cso_2025": 1,
+    "law_evidence_act": 0
+  },
+  "coded_cyber_types_matched": {
+    "uncoded_in_v1": 76,
+    "none": 42,
+    "sextortion_image_abuse": 16,
+    "speech_offence": 4,
+    "other_online_fraud": 3,
+    "harassment_stalking": 2
+  }
+}

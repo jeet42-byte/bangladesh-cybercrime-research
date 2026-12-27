@@ -1,0 +1,164 @@
+{
+  "n_incidents": 96,
+  "n_commentary": 47,
+  "bn_incidents": 91,
+  "en_incidents": 5,
+  "statutory_totals": {
+    "Bangladesh (2012\u20132026)": 5.0,
+    "India (IT/BNS/2026)": 8.0,
+    "UK (OSA/DUAA)": 9.0,
+    "Australia (OSA/Crim.Code)": 9.5,
+    "EU (DSA/Dir.2024)": 10.0
+  },
+  "pcsw_2024_total": 9117,
+  "pcsw_2024_mean": 759.8,
+  "fisher_synthetic_vs_nonsyn": {
+    "arrest_reported": {
+      "syn": "13/17",
+      "nonsyn": "60/79",
+      "or": 1.03,
+      "p": 1.0
+    },
+    "case_or_gd_filed": {
+      "syn": "11/17",
+      "nonsyn": "66/79",
+      "or": 0.36,
+      "p": 0.0963
+    },
+    "victim_minor_cue": {
+      "syn": "3/17",
+      "nonsyn": "10/79",
+      "or": 1.48,
+      "p": 0.6955
+    },
+    "victim_student_cue": {
+      "syn": "6/17",
+      "nonsyn": "36/79",
+      "or": 0.65,
+      "p": 0.5914
+    },
+    "suicide_harm_mentioned": {
+      "syn": "1/17",
+      "nonsyn": "7/79",
+      "or": 0.64,
+      "p": 1.0
+    }
+  },
+  "deepfake_en_vs_bn": {
+    "en": "4/5",
+    "bn": "4/91",
+    "or": 87.0,
+    "p": 0.0001
+  },
+  "deepfake_2023_2026_vs_2018_2022": {
+    "post23": "8/45",
+    "pre23": "0/51",
+    "p": 0.00163
+  },
+  "wilson_cis": {
+    "case_or_gd_filed": {
+      "k": 77,
+      "pct": 80.2,
+      "ci95": [
+        71.1,
+        86.9
+      ]
+    },
+    "arrest_reported": {
+      "k": 73,
+      "pct": 76.0,
+      "ci95": [
+        66.6,
+        83.5
+      ]
+    },
+    "tribunal_or_verdict": {
+      "k": 14,
+      "pct": 14.6,
+      "ci95": [
+        8.9,
+        23.0
+      ]
+    },
+    "pcsw_mentioned": {
+      "k": 0,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        3.8
+      ]
+    },
+    "cid_or_cyber_police": {
+      "k": 28,
+      "pct": 29.2,
+      "ci95": [
+        21.0,
+        38.9
+      ]
+    },
+    "victim_minor_cue": {
+      "k": 13,
+      "pct": 13.5,
+      "ci95": [
+        8.1,
+        21.8
+      ]
+    },
+    "victim_student_cue": {
+      "k": 42,
+      "pct": 43.8,
+      "ci95": [
+        34.3,
+        53.7
+      ]
+    },
+    "suicide_harm_mentioned": {
+      "k": 8,
+      "pct": 8.3,
+      "ci95": [
+        4.3,
+        15.6
+      ]
+    },
+    "law_dsa_2018": {
+      "k": 17,
+      "pct": 17.7,
+      "ci95": [
+        11.4,
+        26.5
+      ]
+    },
+    "law_pornography_act": {
+      "k": 7,
+      "pct": 7.3,
+      "ci95": [
+        3.6,
+        14.3
+      ]
+    },
+    "law_csa_2023": {
+      "k": 1,
+      "pct": 1.0,
+      "ci95": [
+        0.2,
+        5.7
+      ]
+    },
+    "law_cso_2025": {
+      "k": 1,
+      "pct": 1.0,
+      "ci95": [
+        0.2,
+        5.7
+      ]
+    },
+    "law_evidence_act": {
+      "k": 0,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        3.8
+      ]
+    }
+  }
+}
