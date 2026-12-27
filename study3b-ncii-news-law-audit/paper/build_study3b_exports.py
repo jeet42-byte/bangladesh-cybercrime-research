@@ -162,20 +162,20 @@ def md_to_html(md_text: str) -> str:
 
 
 CSS = """
-@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
-body { font-family: "Georgia", "Times New Roman", serif; font-size: 9.8pt; line-height: 1.46; color: #1a2433; margin: 0; }
-.badge { display: inline-block; font-family: "Segoe UI", Arial, sans-serif; font-size: 7.8pt; font-weight: 700;
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+body { font-family: "Georgia", "Times New Roman", serif; font-size: 9.5pt; line-height: 1.43; color: #1a2433; margin: 0; }
+.badge { display: inline-block; font-family: "Segoe UI", Arial, sans-serif; font-size: 7.6pt; font-weight: 700;
          letter-spacing: 0.05em; text-transform: uppercase; color: #0f3460; background: #e8f1f8;
          border: 1px solid #b8d0e8; border-radius: 4px; padding: 2px 8px; margin-bottom: 8px; }
-h1.paper-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 16.0pt; line-height: 1.24; color: #0b2545;
-                 margin: 0 0 10px; font-weight: 700; }
-h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.8pt; color: #0f3460; margin: 16px 0 6px;
-     border-bottom: 1.5px solid #cbd5e1; padding-bottom: 3px; break-after: avoid; }
-h3 { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.2pt; color: #1d4e78; margin: 11px 0 4px; break-after: avoid; }
-p { margin: 5px 0 7px; text-align: justify; }
-p.table-caption { font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; font-weight: 700; color: #0f3460;
-                  margin: 12px 0 4px; text-align: left; break-after: avoid; }
-p.ref-item { padding-left: 18px; text-indent: -18px; font-size: 8.6pt; line-height: 1.38; text-align: left; margin: 3px 0; }
+h1.paper-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 15.6pt; line-height: 1.24; color: #0b2545;
+                 margin: 0 0 9px; font-weight: 700; }
+h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.4pt; color: #0f3460; margin: 14px 0 5px;
+     border-bottom: 1.5px solid #cbd5e1; padding-bottom: 2px; break-after: avoid; }
+h3 { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.9pt; color: #1d4e78; margin: 10px 0 4px; break-after: avoid; }
+p { margin: 4.5px 0 6px; text-align: justify; }
+p.table-caption { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.8pt; font-weight: 700; color: #0f3460;
+                  margin: 10px 0 3px; text-align: left; break-after: avoid; }
+p.ref-item { padding-left: 16px; text-indent: -16px; font-size: 7.9pt; line-height: 1.32; text-align: left; margin: 2px 0; }
 ul, ol { margin: 4px 0 8px; padding-left: 20px; }
 li { margin: 2.5px 0; }
 code { font-family: "Consolas", monospace; font-size: 8.2pt; background: #f1f5f9; padding: 1px 3px; border-radius: 3px; color: #0f3460; }

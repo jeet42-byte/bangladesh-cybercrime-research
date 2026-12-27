@@ -23,12 +23,12 @@
 
 ## Abstract
 
-**Background:** Artificial-intelligence-generated deepfake imagery, sextortion, and non-consensual intimate imagery (NCII) represent rapidly escalating forms of technology-facilitated gender-based violence (TF-GBV). Our companion systematic PRISMA-ScR gap audit (`1,071` included records; `10.5281/zenodo.25614670`) revealed acute empirical, methodological, and quality gaps in Bangladesh—with zero randomised causal experiments and only `6/37` (`16.2%`) local studies in verified Scopus Q1/Q2 journals. Because population-level human surveys face prolonged ethics and recruitment barriers, rigorous secondary empirical benchmarks using public archival and statutory data are urgently needed.  
-**Methods:** We performed a bilingual (`Bangla` and `English`) computational extraction, deduplication, precision audit, and strict anonymisation (zero names, URLs, or identifying text exported) across `1,964` unique Bangladeshi cybercrime news articles (`2018–2026`) from six major national outlets (`Dhaka Post`, `Jagonews24`, `Risingbd`, `The Business Standard`, `The Daily Star`, `Dhaka Tribune`). We triangulated extracted case profiles against official **Police Cyber Support for Women (PCSW)** 2024 monthly complaint counts (`N = 9,117`, reported via Bangladesh Sangbad Sangstha / Bangladesh Police HQ) and scored Bangladesh's statutory framework (`2012–2026`) against **India**, the **United Kingdom**, **Australia**, and the **European Union** on a 10-point NCII and deepfake legislative readiness rubric.  
-**Results:** Screening yielded **`143` relevant records** (`96` anonymised incident cases; `47` commentary/policy explainers; `21` non-sexual political/macro deepfakes excluded). Three empirical findings stand out. First, **AI deepfake emergence is statistically significant:** explicit AI deepfake incidents rose from **`0/51` (`0.0%`) in `2018–2022`** to **`8/45` (`17.8%`) in `2023–2026`** (Fisher exact `p = 0.0016`), alongside `9` morphed/edited fakes. Second, **English-only monitoring severely distorts the evidence base:** **`91/96` (`94.8%`)** of incident cases appeared in **Bengali-language** outlets, while English outlets disproportionately featured AI deepfakes (`4/5` = `80.0%` vs. `4/91` = `4.4%`; **`OR = 87.0`, `p = 0.0001`**). Third, **acute institutional and evidentiary invisibility persists:** **`0/96` (`0.0%`, 95% Wilson CI `0.0–3.8%`)** of incident reports mentioned **PCSW (`01320-000888`)** despite PCSW logging **`9,117` complaints in 2024 alone** (`mean = 759.8/month`, peaking at `979` in September 2024), and **`0/96`** cited the **Evidence (Amendment) Act 2022** (`s.65B`). Harm severity is substantial: `63/96` (`65.6%`) involved female victims, `42/96` (`43.8%`) student cues, `13/96` (`13.5%`) minor cues, `36/96` (`37.5%`) known or intimate-partner offenders, and **`8/96` (`8.3%`)** suicide/self-harm. On the 10-point statutory readiness rubric, **Bangladesh scores `5.0/10.0`**, trailing **India (`8.0/10.0`, including its February 2026 2-hour NCII/deepfake takedown rule)**, the **UK (`9.0/10.0`)**, **Australia (`9.5/10.0`)**, and the **EU (`10.0/10.0`)**.  
-**Conclusion:** Bangladesh urgently requires a victim-triggered statutory platform takedown SLA (`2–24 hours`), an independent victim-facing online-safety regulator modelled on Australia's eSafety Commissioner, explicit deepfake-creation criminalisation separated from speech-chilling clauses, forensic `s.65B` capacity for AI media, and systematic public visibility of PCSW reporting channels.
+**Background:** AI-generated deepfake imagery, sextortion, and non-consensual intimate imagery (NCII) constitute rapidly growing technology-facilitated gender-based violence (TF-GBV), yet empirical evidence and statutory protections in South Asia lag behind global benchmarks.  
+**Methods:** We extracted, deduplicated, precision-audited, and strictly anonymised (SHA-256 IDs; zero names, raw text, or URLs) **`1,964` unique Bangladeshi cybercrime news articles** (`2018–2026`, six national outlets, `Bangla` and `English`). We triangulated incident reports against official **Police Cyber Support for Women (PCSW)** 2024 monthly complaints (`N = 9,117`) and scored Bangladesh's laws (`2012–2026`) against **India**, the **UK**, **Australia**, and the **EU** on a 10-point NCII/deepfake statutory readiness rubric.  
+**Results:** Screening yielded **`96` anonymised incident cases** and `47` commentary pieces. Explicit AI deepfake incidents rose from **`0/51` (`0.0%`) in `2018–2022`** to **`8/45` (`17.8%`) in `2023–2026`** (Fisher exact `p = 0.0016`), plus `9` morphed fakes. English-only monitoring misses **`94.8%`** of incidents (`91/96` appeared in Bengali) while over-indexing AI deepfakes (`80.0%` EN vs. `4.4%` BN; **`OR = 87.0`, `p = 0.0001`**). Severe harm is prominent (`65.6%` female, `43.8%` student, `13.5%` minor, `37.5%` known/partner offender, **`8.3%` suicide/self-harm**). Notably, **`0/96`** cited **PCSW** (`9,117` complaints in 2024) or the **Evidence (Amendment) Act 2022** (`s.65B`). Bangladesh scores **`5.0/10.0`**, trailing India (`8.0`, Feb 2026 2-hour takedown rule), UK (`9.0`), Australia (`9.5`), and EU (`10.0`).  
+**Conclusion:** Bangladesh urgently requires a victim-triggered `2–24 hour` takedown SLA, an independent online-safety regulator, explicit deepfake-creation criminalisation, forensic `s.65B` capacity, and routine media signposting of PCSW channels.
 
-**Keywords:** deepfake; non-consensual intimate imagery; sextortion; TF-GBV; bilingual news analysis; statutory audit; platform takedown; Bangladesh
+**Keywords:** deepfake; non-consensual intimate imagery; sextortion; platform takedown; statutory audit; Bangladesh
 
 ---
 
@@ -66,6 +66,9 @@ We evaluated five legal regimes on **10 objective legislative criteria** scored 
 - **United Kingdom:** *Online Safety Act 2023* (Ofcom) + *Data (Use and Access) Act 2025* (criminalising creating/requesting intimate deepfakes).
 - **Australia:** *Online Safety Act 2021* (eSafety Commissioner) + *Criminal Code Amendment (Deepfake Sexual Material) Act 2024*.
 - **European Union:** *Digital Services Act (2022)* + *Directive (EU) 2024/1385* (violence against women & cyberviolence) + *EU AI Act Art.50*.
+
+### 2.4 Computational and AI-Assisted Research Tools (Methodological Disclosure)
+Per Elsevier's separation of *research-process* and *writing-process* AI disclosures, data extraction, deduplication, statistical testing (`scipy.stats`), and figure plotting (`matplotlib`) were executed deterministically in Python (`scripts/extract_anonymised_ncii.py`, `scripts/build_figures_and_stats.py`) using reproducible rules rather than black-box LLM coding. Google Gemini was used during script drafting, bilingual regex debugging, and initial web-assisted statutory discovery; all script outputs, Bengali word-boundary triggers, statutory references, and aggregate figures were verified by the author. **All four figures are programmatic data plots (`matplotlib`); no generative AI imagery or altered primary research images were used.**
 
 ---
 
@@ -150,6 +153,9 @@ Using zero intrusive human surveys and 100% verifiable public data, this study d
 
 ---
 
+## CRediT authorship contribution statement
+**Ahnaf Akif:** Conceptualisation, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing – original draft, Writing – review & editing, Visualisation, Project administration.
+
 ## Funding and Competing Interests
 This research received no specific grant from any funding agency. The author declares no competing financial or personal interests.
 
@@ -157,7 +163,7 @@ This research received no specific grant from any funding agency. The author dec
 All reproducible extraction scripts, statistical tests, figure generators, the comparative statutory matrix (`statutory_rubric_matrix.csv`), and the **strictly anonymised** analytical dataset (`anonymised_bd_ncii_deepfake_cases.csv` — zero names, raw text, or URLs) are archived at `https://github.com/jeet42-byte/bangladesh-cybercrime-research/tree/main/study3b-ncii-news-law-audit`. Raw scraped article bodies remain unpublished to protect victim privacy and publisher copyright.
 
 ## Declaration of generative AI and AI-assisted technologies in the writing process
-During the preparation of this work the author used Google Gemini in order to assist with Python extraction/statistical/plotting scripts, bilingual regex debugging, statutory synthesis checks, and manuscript drafting. After using this tool/service, the author reviewed and edited the content as needed (including auditing regex triggers for Bengali substring errors and verifying zero PII export) and takes full responsibility for the content of the publication.
+During the preparation of this work the author used Google Gemini in order to improve readability, structure the manuscript, and draft prose sections. After using this tool/service, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication.
 
 ---
 
