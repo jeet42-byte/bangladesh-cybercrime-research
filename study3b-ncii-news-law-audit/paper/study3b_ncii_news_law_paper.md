@@ -61,7 +61,7 @@ To evaluate survivor-channel visibility fairly, we triangulated **only post-laun
 
 ### 2.3 Comparative Statutory Readiness Rubric (10 Criteria — Heuristic Index)
 Five legal regimes were scored on **10 objective legislative criteria** (`1.0` = Enacted, `0.5` = Partial/transitional/indirect, `0.0` = Absent). Because equal weighting assigns identical points to provisions of unequal operational impact (e.g., a 2-hour takedown SLA vs. disaggregated reporting), the total score (`Max = 10.0`) is interpreted explicitly as a **heuristic comparative checklist** rather than a cardinal legal-efficacy metric:
-- **Bangladesh (`2012–2026`):** *Pornography Control Act 2012* (`s.8(1)–(6)`), *Evidence (Amendment) Act 2022* (`ss.3, 45, 65A–65B, 81A, 90A`), *Cyber Security Ordinance 2025* (replacing *CSA 2023* — noting that repealed *CSA 2023 s.25* speech clauses were omitted in the gazetted 2025 Ordinance while TF-GBV definitions and *Section 8* BTRC/NCSA blocking powers evolved through `2026`).
+- **Bangladesh (`2012–2026`):** *Pornography Control Act 2012* (`s.8(1)–(6)`), *Evidence (Amendment) Act 2022* (`ss.3, 45, 65A–65B, 81A, 90A`), *Cyber Security Ordinance 2025* (replacing *CSA 2023* — noting that repealed *CSA 2023 s.25* speech clauses were omitted in the gazetted 2025 Ordinance while TF-GBV definitions and *Section 8* Bangladesh Telecommunication Regulatory Commission [BTRC] / National Cyber Security Agency [NCSA] blocking powers evolved through `2026`).
 - **India:** *IT Act 2000* (`ss.66C, 66D, 66E, 67, 67A, 67B, 79`), *Bharatiya Nyaya Sanhita (BNS) 2023* (`ss.77, 79, 356`), and *IT (Intermediary Guidelines) Amendment Rules, 2026* (`G.S.R. 120(E)`, notified **10 Feb 2026**, effective **20 Feb 2026**: **`2-hour`** NCII/deepfake takedown rule; **`3-hour`** government/court orders).
 - **United Kingdom:** *Online Safety Act 2023* (`s.188`, inserting `s.66B` Sexual Offences Act 2003; Ofcom) + *Data (Use and Access) Act 2025* (**`s.138`**, inserting **`ss.66E–66F`** Sexual Offences Act 2003 criminalising **creating and requesting** purported intimate images even if never shared).
 - **Australia:** *Online Safety Act 2021* (eSafety Commissioner) + *Criminal Code Amendment (Deepfake Sexual Material) Act 2024* (**Act No. 78, 2024**).
@@ -92,13 +92,13 @@ Denominator-adjusted language comparison confirms two distinct distortions:
 | **Media type** | Non-synthetic / unspecified intimate | `79` (`82.3%`) | Baseline mass sextortion/NCII |
 | | Morphed / edited fake | `9` (`9.4%`) | Superimposed/edited imagery |
 | | AI deepfake | `8` (`8.3%`) | `0/51` (`2018–22`) vs. `8/45` (`2023–26`; `p = 0.00163`) |
-| **Offense subtype** | Sextortion / blackmail | `60` (`62.5%`) | Coercion / money / silence threats |
+| **Offence subtype** | Sextortion / blackmail | `60` (`62.5%`) | Coercion / money / silence threats |
 | | Non-consensual intimate sharing | `26` (`27.1%`) | Leak/circulation without extortion cue |
-| | Synthetic NCII / abuse | `10` (`10.4%`) | Fake-imagery abuse w/o ransom cue |
+| | Synthetic NCII / abuse | `10` (`10.4%`) | Fake-imagery abuse without ransom cue |
 | **Victim gender** | Female (`30` unspec. = `31.2%`) | `63` (`65.6%`) | **`95.5%` of specified** (`63/66`; male `2`, mixed `1`) |
 | **Offender link** | Known/intimate partner (`53` unspec. = `55.2%`) | `36` (`37.5%`) | **`83.7%` of specified** (`36/43`; stranger `3`, unclear `4`) |
 | **Primary platform** | Facebook / Messenger (`31` unspec. = `32.3%`) | `50` (`52.1%`) | **`76.9%` of specified** (`50/65`) |
-| **District** | Dhaka (`40` unspec. = `41.7%`) | `15` (`15.6%`) | **`26.8%` of specified** (`15/56`; Rajshahi `6`, Barishal/Rangpur `5`) |
+| **District** | Dhaka (`40` unspec. = `41.7%`) | `15` (`15.6%`) | **`26.8%` of specified** (`15/56`; Rajshahi `6`, Barishal `5`, Rangpur `5`) |
 | **Vulnerability** | Student cue / Minor cue | `42` (`43.8%`) / `13` (`13.5%`) | 95% CI: `34.3–53.7%` / `8.1–21.8%` |
 | **Severe harm** | Suicide / self-harm mentioned | **`8` (`8.3%`)** | 95% CI: `4.3–15.6%` |
 
@@ -107,7 +107,7 @@ After Facebook/Messenger (`50/96` = `52.1%`; `76.9%` of specified), encrypted me
 
 `[FIGURE_2_PROFILE]`
 
-News reporting exhibits heavy **intake police-action bias** (`77/96 = 80.2%` case/GD filed; `73/96 = 76.0%` arrest reported; `28/96 = 29.2%` `CID`/Cyber Police), whereas **downstream judicial outcomes** (`14/96 = 14.6%`, CI `8.9–23.0%`) appear rarely. Fisher exact tests comparing **synthetic (`n = 17`) vs. non-synthetic (`n = 79`)** articles showed no significant difference in arrests (`13/17` vs. `60/79`, `OR = 1.03`, CI `0.27–4.85`, `p = 1.00`), minor cues (`OR = 1.47`, `p = 0.70`), student cues (`OR = 0.65`, `p = 0.59`), or suicide mentions (`OR = 0.65`, `p = 1.00`); case-filing cues were non-significantly lower in synthetic cases (`11/17` vs. `66/79`, `OR = 0.37`, CI `0.10–1.43`, `p = 0.096`).
+News reporting exhibits heavy **intake police-action bias** (`77/96 = 80.2%` case or General Diary [GD] filed; `73/96 = 76.0%` arrest reported; `28/96 = 29.2%` Criminal Investigation Department [CID] / Cyber Police), whereas **downstream judicial outcomes** (`14/96 = 14.6%`, CI `8.9–23.0%`) appear rarely. Fisher exact tests comparing **synthetic (`n = 17`) vs. non-synthetic (`n = 79`)** articles showed no significant difference in arrests (`13/17` vs. `60/79`, `OR = 1.03`, CI `0.27–4.85`, `p = 1.00`), minor cues (`OR = 1.47`, `p = 0.70`), student cues (`OR = 0.65`, `p = 0.59`), or suicide mentions (`OR = 0.65`, `p = 1.00`); case-filing cues were non-significantly lower in synthetic cases (`11/17` vs. `66/79`, `OR = 0.37`, CI `0.10–1.43`, `p = 0.096`).
 
 Two stark **institutional and evidentiary blind spots** registered `0.0%` visibility:
 1. **Post-launch `PCSW` (`01320-000888`) invisibility:** Excluding pre-launch `2018–2020` articles (`n = 12`), **`0 / 84` (`0.0%`, 95% Wilson CI `0.0–4.4%`)** eligible `2021–2026` incident articles mentioned PCSW—despite official BSS/Police HQ figures showing **`9,117` complaints in 2024 alone** (`mean = 759.8/month`, peaking at **`979`** in September 2024; `60,808+` women reached cumulatively by Sept 2024).
@@ -124,7 +124,7 @@ Table 2 and Figure 4 compare Bangladesh (`2012–2026`) against four benchmark j
 | Jurisdiction | Score | Core Strengths | Critical Remaining Gaps |
 | :--- | :---: | :--- | :--- |
 | **Bangladesh (`2012–2026`)** | **`5.0 / 10`** | *PCA 2012 s.8* minor/distribution penalties; *Evidence Act 2022* (`s.65B`); evolving *CSO 2025* TF-GBV focus | **No victim-triggered takedown SLA** (`0`); **no independent eSafety regulator** (`0`); **no synthetic-media labelling duty** (`0`); weak media anonymity & `s.65B` deepfake forensics |
-| **India (`IT / BNS / 2026`)** | `8.0 / 10` | **`G.S.R. 120(E)` (10 Feb 2026): 2-hour NCII/deepfake takedown** + SGI labelling; *IT Act ss.66E/67A*; *BNS ss.77/79* | No independent eSafety Commissioner; partial standalone deepfake-creation offence |
+| **India (`IT / BNS / 2026`)** | `8.0 / 10` | **`G.S.R. 120(E)` (10 Feb 2026): 2-hour NCII/deepfake takedown** + synthetically generated information (SGI) labelling; *IT Act ss.66E/67A*; *BNS ss.77/79* | No independent eSafety Commissioner; partial standalone deepfake-creation offence |
 | **United Kingdom (`2023–2025`)** | `9.0 / 10` | *OSA 2023 s.188* (`s.66B` sharing/threats); *DUAA 2025 s.138* (**`ss.66E–66F` creating/requesting** deepfakes) | Partial universal deepfake watermark mandate; sextortion relies on combined offences |
 | **Australia (`2021–2024`)** | `9.5 / 10` | Independent **eSafety Commissioner** removal notices; *Criminal Code Amendment Act No. 78, 2024* | Voluntary industry codes for universal synthetic-media watermarking |
 | **EU (`DSA / Dir. 2024/1385`)** | `10.0 / 10` | Mandatory NCII/deepfake criminalisation (*Dir. 2024/1385*, 14 May 2024); *DSA* trusted flaggers; *AI Act Art.50* | Cross-member-state implementation latency |
@@ -136,10 +136,10 @@ Table 2 and Figure 4 compare Bangladesh (`2012–2026`) against four benchmark j
 ### 4.1 Reconciling Language Diffusion, Police Intake & Structural Lag
 Two methodological and policy realities emerge. **First, English-only monitoring distorts both volume and chronology:** even after normalising denominators, Bengali articles record **`5.73×` higher** NCII/sextortion rates (`6.09%` vs. `1.06%`), while English reporting captured AI deepfakes two years earlier (`2023–2024` vs. `2025–2026`). **Second, Bangladesh's crime desk routinely covers arrests (`76.0%`) yet omits survivor-support channels (`0/84` post-launch PCSW mentions)**—forfeiting vital public-health signposting in a domain where **`8.3%`** of articles mention suicide or self-harm.
 
-Complementing **Ferdous (2026)**'s qualitative account of Bangladeshi survivors navigating silence and institutional friction, our heuristic audit highlights a **`5.0/10.0` statutory readiness lag**. Notably, **India's February 2026 `2-hour` rule (`G.S.R. 120(E)`)** and the **UK's `DUAA 2025 s.138` (`ss.66E–66F`)** prove that common-law jurisdictions can decouple *rapid victim-triggered takedowns* and *standalone deepfake-creation offences* from speech-chilling national-security censorship.
+Complementing **Ferdous's (2026)** qualitative account of Bangladeshi survivors navigating silence and institutional friction, our heuristic audit highlights a **`5.0/10.0` statutory readiness lag**. Notably, **India's February 2026 `2-hour` rule (`G.S.R. 120(E)`)** and the **UK's `DUAA 2025 s.138` (`ss.66E–66F`)** prove that common-law jurisdictions can decouple *rapid victim-triggered takedowns* and *standalone deepfake-creation offences* from speech-chilling national-security censorship.
 
 ### 4.2 Five Actionable Reforms for Bangladesh
-1. **Enact a victim-triggered `2–24 hour` NCII/deepfake takedown SLA**, strictly decoupled from *Section 8* executive/BTRC blocking powers.
+1. **Enact a victim-triggered `2–24 hour` NCII/deepfake takedown service-level agreement (SLA)**, strictly decoupled from *Section 8* executive/BTRC blocking powers.
 2. **Establish an independent, victim-facing Online Safety Commissioner** (modelled on Australia's eSafety Commissioner) with Bangla-language portal intake and administrative removal notices.
 3. **Codify a standalone deepfake intimate-image creation/solicitation offence** (modelled on UK *DUAA 2025 s.138* / *ss.66E–66F* and Australia's *Act No. 78, 2024*) plus an unambiguous statutory sextortion definition.
 4. **Operationalise `Evidence (Amendment) Act 2022` (`s.65B`) for AI media** via CID digital-forensics certification templates and magistrate training.
@@ -175,7 +175,7 @@ Aborisade, R. A. (2021). Image-based sexual abuse in a culturally conservative N
 
 Akif, A. (2026). *Synthetic shame and silent victims: A systematic research-gap audit and pre-registered experimental protocol on deepfake sextortion, non-consensual intimate imagery (NCII), and police-reporting barriers in Bangladesh* [Stage-1 Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25614670
 
-Bangladesh Sangbad Sangstha (BSS). (2025). *PCSW received 9,117 cyber harassment complaints in 2024* [Official report citing Bangladesh Police HQ; monthly series Jan–Dec 2024; retrieved December 2026]. https://www.bssnews.net/ (exact article path archived via search snapshot; verify direct permalink during typeset proof)
+Bangladesh Sangbad Sangstha (BSS). (2025). *PCSW received 9,117 cyber harassment complaints in 2024* [Report citing Bangladesh Police HQ; monthly series Jan–Dec 2024; retrieved December 2026]. https://www.bssnews.net/ [Direct article permalink to be confirmed at proof stage].
 
 Birrer, A., & Just, N. (2024). What we know and don’t know about deepfakes: An investigation into the state of the research and regulatory landscape. *New Media & Society*, 27(12), 6819–6838. https://doi.org/10.1177/14614448241253138
 
@@ -185,7 +185,7 @@ Commonwealth of Australia. (2024). *Criminal Code Amendment (Deepfake Sexual Mat
 
 European Parliament & Council of the European Union. (2024). *Directive (EU) 2024/1385 of 14 May 2024 on combating violence against women and domestic violence*. Official Journal of the European Union. https://eur-lex.europa.eu/eli/dir/2024/1385/oj
 
-Ferdous, A. (2026). Between silence and the state: Victim-survivors’ justice journeys in cases of image-based abuse and sextortion in Bangladesh. *International Review of Victimology*, 02697580261481849. https://doi.org/10.1177/02697580261481849
+Ferdous, A. (2026). Between silence and the state: Victim-survivors’ justice journeys in cases of image-based abuse and sextortion in Bangladesh. *International Review of Victimology*, Advance online publication. https://doi.org/10.1177/02697580261481849
 
 Flynn, A., Powell, A., Scott, A. J., & Cama, E. J. (2021). Deepfakes and digitally altered imagery abuse: A cross-country exploration of an emerging form of image-based sexual abuse. *The British Journal of Criminology*, 62(6), 1341–1358. https://doi.org/10.1093/bjc/azab111
 
